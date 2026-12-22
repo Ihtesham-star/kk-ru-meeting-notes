@@ -1,0 +1,341 @@
+{
+ "id": "ru-2-0",
+ "language": "ru",
+ "setting": "a clinic department morning meeting",
+ "checked": true,
+ "checker_problems": [
+  "All 12 anchors are verbatim from a single turn and each occurs once; no digits in any turn.",
+  "The key folded two different things into one task: Daniyar taking over acceptance of the ultrasound machine (no deadline said) and preparing the room (by the twenty-second of December). Split into two tasks; the acceptance task is anchored on 'значит, приёмку берёт Данияр'.",
+  "Added a missing fact: Erlan is on leave from next week (the reason the acceptance proposal was dropped).",
+  "Minor unkeyed remarks left out on purpose: Daniyar 'розетки я сам проверю', old couch goes to the corridor for now, gloves and syringes will last only a few days. A tool that extracts them should not be penalised heavily."
+ ],
+ "language_note": "Russian only; not applicable. The Russian is natural and has no spelling mistakes.",
+ "turns": [
+  {
+   "speaker": "Гульнара",
+   "text": "Доброе утро, коллеги. Все на месте? Давайте потихоньку начинать."
+  },
+  {
+   "speaker": "Айгерим",
+   "text": "Доброе утро. Сауле сейчас подойдёт, она на ресепшене задержалась."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Доброе. Ну и мороз сегодня, у меня машина еле завелась."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Да уж, зима настоящая. Ладно, Данияр, расскажите, как прошла ночь?"
+  },
+  {
+   "speaker": "Данияр",
+   "text": "В целом спокойно. За ночь к нам поступило семь пациентов, все стабильные."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Хорошо. Тяжёлых среди них нет?"
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Нет, одного наблюдаем чуть внимательнее, но ничего срочного."
+  },
+  {
+   "speaker": "Сауле",
+   "text": "Извините, опоздала, там очередь с утра. Доброе утро всем."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Ничего страшного, садитесь. Первый вопрос — обход. В девять мы не успеваем закончить до начала приёма."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "А может, наоборот, сдвинуть общий обход на половину десятого? Спокойно закончим пятиминутку, никто не бежит."
+  },
+  {
+   "speaker": "Айгерим",
+   "text": "Ой, нет, тогда все процедуры съедут, у меня медсёстры сразу после обхода на капельницах."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Согласен с Айгерим, позже — только хуже. Лучше уж раньше."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Ну да, пожалуй, про процедуры я не подумал. Снимаю предложение."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Тогда решаем так: с понедельника общий обход начинается в восемь тридцать."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Хорошо, договорились, встану пораньше."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Дальше. Айгерим, что у нас с расходными материалами?"
+  },
+  {
+   "speaker": "Айгерим",
+   "text": "Перчатки заканчиваются, шприцы тоже, эм, осталось буквально на несколько дней."
+  },
+  {
+   "speaker": "Сауле",
+   "text": "Напомню, бюджет на расходники у нас в этом месяце четыреста восемьдесят тысяч тенге."
+  },
+  {
+   "speaker": "Айгерим",
+   "text": "Уложимся, я вчера считала, даже немного останется."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Тогда, Айгерим, оформите заявку на перчатки и шприцы до четверга."
+  },
+  {
+   "speaker": "Айгерим",
+   "text": "Сделаю, до четверга отправлю в снабжение."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Теперь про новый аппарат. Сауле, есть какие-то новости?"
+  },
+  {
+   "speaker": "Сауле",
+   "text": "Да, поставщик вчера подтвердил: аппарат УЗИ привезут двадцать третьего декабря."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Наконец-то, полгода уже ждём."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Кто-то должен его принять и подписать акт. Ерлан, давайте приёмку аппарата возьмёте вы."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Я бы с радостью, но я же со следующей недели в отпуске."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Точно, совсем забыла. Тогда кто у нас может?"
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Могу я, я с этой моделью уже работал на прошлом месте."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Отлично, значит, приёмку берёт Данияр. Данияр, и подготовьте кабинет к установке до двадцать второго декабря."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Понял, кабинет освободим, розетки я сам проверю."
+  },
+  {
+   "speaker": "Айгерим",
+   "text": "А старую кушетку оттуда куда девать?"
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Пока в коридор, потом разберёмся."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Хорошо. Следующее — журнал передачи смены. Бумажный и электронный у нас расходятся, это непорядок."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Если честно, бумажный никто нормально не заполняет."
+  },
+  {
+   "speaker": "Айгерим",
+   "text": "Медсёстрам тоже удобнее в компьютере, только пусть он будет один."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Я за электронный, там хотя бы почерк разбирать не надо."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Все согласны? Тогда с первого января журнал передачи смены ведём только в электронном виде."
+  },
+  {
+   "speaker": "Сауле",
+   "text": "Согласна. Доступы у всех уже есть."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Ерлан, раз вы уходите в отпуск — отчёт по ночным дежурствам за декабрь сдайте мне до пятницы."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "До пятницы, хм, постараюсь. Нет, сдам, сдам, не переживайте."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Спасибо. И последнее — праздники. В прошлом году один врач на смене, это было очень тяжело."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Очень. Я тогда до самого утра ни разу не присел."
+  },
+  {
+   "speaker": "Айгерим",
+   "text": "Давайте по двое, иначе опять будет то же самое."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Я не против, хоть меня самого и не будет."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Решено: в праздничные дни дежурим по два врача в смену."
+  },
+  {
+   "speaker": "Сауле",
+   "text": "Тогда график придётся переделывать."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Да. Сауле, обновите график дежурств и повесьте его на стенд."
+  },
+  {
+   "speaker": "Сауле",
+   "text": "Хорошо, сделаю."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Вопросы у кого-нибудь остались?"
+  },
+  {
+   "speaker": "Айгерим",
+   "text": "Нет, всё ясно."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "У меня тоже нет."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Тогда всем спасибо, хорошего рабочего дня."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Спасибо, до свидания."
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "к нам поступило семь пациентов",
+   "turn": 4,
+   "summary_en": "Seven patients were admitted during the night.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "сдвинуть общий обход на половину десятого",
+   "turn": 9,
+   "summary_en": "Erlan proposed moving the general ward round to half past nine; he withdrew it and an earlier time (eight thirty) was agreed instead.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "с понедельника общий обход начинается в восемь тридцать",
+   "turn": 13,
+   "summary_en": "From Monday the general ward round starts at eight thirty.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "в этом месяце четыреста восемьдесят тысяч тенге",
+   "turn": 17,
+   "summary_en": "The consumables budget for this month is four hundred eighty thousand tenge.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "оформите заявку на перчатки и шприцы до четверга",
+   "turn": 19,
+   "summary_en": "Aigerim must submit the order request for gloves and syringes by Thursday.",
+   "owner": "Айгерим",
+   "deadline_words": "до четверга"
+  },
+  {
+   "kind": "fact",
+   "anchor": "аппарат УЗИ привезут двадцать третьего декабря",
+   "turn": 22,
+   "summary_en": "The new ultrasound machine will be delivered on the twenty-third of December.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "давайте приёмку аппарата возьмёте вы",
+   "turn": 24,
+   "summary_en": "Gulnara proposed that Erlan handle acceptance of the ultrasound machine; dropped because he will be on leave, and Daniyar took it instead.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "я же со следующей недели в отпуске",
+   "turn": 25,
+   "summary_en": "Erlan is on leave starting next week.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "значит, приёмку берёт Данияр",
+   "turn": 28,
+   "summary_en": "Daniyar handles acceptance of the ultrasound machine and signs the acceptance act (no deadline stated).",
+   "owner": "Данияр",
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "подготовьте кабинет к установке до двадцать второго декабря",
+   "turn": 28,
+   "summary_en": "Daniyar must prepare the room for installation of the ultrasound machine by the twenty-second of December.",
+   "owner": "Данияр",
+   "deadline_words": "до двадцать второго декабря"
+  },
+  {
+   "kind": "decision",
+   "anchor": "журнал передачи смены ведём только в электронном виде",
+   "turn": 36,
+   "summary_en": "From the first of January the shift handover log is kept only in electronic form.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "отчёт по ночным дежурствам за декабрь сдайте мне до пятницы",
+   "turn": 38,
+   "summary_en": "Erlan must hand in the December night-duty report to Gulnara by Friday.",
+   "owner": "Ерлан",
+   "deadline_words": "до пятницы"
+  },
+  {
+   "kind": "decision",
+   "anchor": "дежурим по два врача в смену",
+   "turn": 44,
+   "summary_en": "On holidays two doctors will be on duty per shift.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "обновите график дежурств и повесьте его на стенд",
+   "turn": 46,
+   "summary_en": "Saule must update the duty schedule and post it on the notice board (no deadline stated).",
+   "owner": "Сауле",
+   "deadline_words": null
+  }
+ ]
+}

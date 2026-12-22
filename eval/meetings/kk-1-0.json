@@ -1,0 +1,333 @@
+{
+ "id": "kk-1-0",
+ "language": "kk",
+ "setting": "a weekly sales team meeting at a trading company",
+ "checked": true,
+ "checker_problems": [
+  "All 12 anchors are exact, single-occurrence copies from one turn; no digits in the turns.",
+  "Key item for Saule merges two things: the decision that Saule (not Nurlan) goes to the exhibition and the task to send the application. Split into a separate decision item with anchor 'Сәуле, көрмеге сен барасың'; the task anchor is unchanged.",
+  "Missing fact added: the shop 'Нұр Маркет' has still not paid (background for Daniyar's task).",
+  "Minor, not added: Nurlan says he already wrote to the supplier about tea; Saule says she will look at the application form today (part of her application task)."
+ ],
+ "language_note": "Kazakh is natural spoken style and correctly spelled with proper Kazakh letters. No clear mistakes. Small stylistic points only: 'жеті пайызға дейін ғана көтере аламыз' (\"raise\" a discount) is slightly loose but normal in speech; 'қатысу жарнасы' is acceptable for participation fee.",
+ "turns": [
+  {
+   "speaker": "Ерлан",
+   "text": "Сәлеметсіздер ме, әріптестер! Бәрі жиналды ма, бастай берейік пе?"
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Сәлеметсіз бе, Ерлан аға. Сәуле ғана жоқ, қазір келеді деді."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Келдім, келдім, кешіріңіздер, лифт тағы істемей тұр екен."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Ештеңе етпес. Қалай, демалыс жақсы өтті ме?"
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Жақсы, балаларды сырғанаққа апардым, өзім де шаршап қалдым."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Жарайсың. Жә, іске көшейік. Айгүл, өткен аптаның қорытындысы қандай?"
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Өткен аптада жалпы сатылым он екі миллион төрт жүз мың теңге болды."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Жаман емес, бірақ көтерме клиенттер азайып бара жатқан сияқты ғой."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Иә, сол үшін айтайын дегенім, көтерме сатып алушыларға он пайыз жеңілдік берсек қайтеді?"
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Он пайыз тым көп қой, Данияр, пайдамыздан түк қалмайды."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Ммм, мүмкін... бірақ бәсекелестер де беріп жатыр ғой."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Мен есептеп көрдім, жеті пайызға дейін ғана көтере аламыз."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Онда былай келісейік: көтерме клиенттерге жеті пайыз жеңілдік береміз, одан артық емес."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Жарайды, келістім, жеті болсын."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Айгүл, сен жаңа баға тізімін сәрсенбіге дейін дайындап берші."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Жақсы, сәрсенбіге үлгеремін."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Нұрлан, қоймада не жағдай?"
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Қоймада қазір үш жүз елу қорап шай қалды, қалған тауар жеткілікті."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Ой, шай аз екен ғой, мереке алдында тез өтіп кетеді."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Иә, білемін, жеткізушіге жазып қойдым, жауап күтіп отырмын."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Жақсы. Нұрлан, сен қойманың толық есебін жұма күні түске дейін маған жібер."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Жарайды, жіберемін."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Енді көрме туралы. Қарағандыда азық-түлік көрмесі болады, естідіңдер ме?"
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Естідім, былтыр бармай қалып едік, кейін өкініп қалдық."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Қатысу қымбат емес пе екен?"
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Сұрап білдім, көрмеге қатысу жарнасы сексен мың теңге екен."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Е, ол көп ақша емес. Қалай ойлайсыңдар, барамыз ба?"
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Менің ойымша бару керек, жаңа клиент табамыз."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Мен де қосыламын."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Ендеше шештік, биыл Қарағандыдағы көрмеге қатысамыз."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Кім барады сонда? Көрмеге Нұрланды жіберейік, ол тауарды жақсы біледі."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Ойбай, мен бара алмаймын, қойманы кімге тастаймын?"
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Иә, дұрыс айтады, Нұрлан қоймада қалсын."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Онда Сәуле барсын, ол клиенттермен жақсы сөйлеседі."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Мен қарсы емеспін, барайын."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Келістік. Сәуле, көрмеге сен барасың, өтінімді де жиырма бесінші желтоқсанға дейін өзің жіберіп қой."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Жақсы, бүгін-ақ формасын қарап шығамын."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Тағы не бар еді... Ә, «Нұр Маркет» дүкені ақшасын әлі төлемепті ғой."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Иә, екі рет хат жаздым, жауап жоқ."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Данияр, сен «Нұр Маркет» директорына өзің қоңырау шалып, қарыздың жайын анықташы."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Жарайды, сөйлесіп көрейін, директорын танимын."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Айтпақшы, жиналыс уақытын өзгертсек қайтеді? Түстен кейін клиенттер көп келеді."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Рас, маған да таңертең ыңғайлы."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Жақсы ұсыныс. Қарсы адам жоқ па?"
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Жоқ, таңертең жақсы."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Онда келесі аптадан бастап жиналысты дүйсенбі таңғы тоғызда өткіземіз."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Тоғызда ма... жарайды, ерте тұрамыз енді."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Басқа сұрақ бар ма?"
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Менде жоқ."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Онда рақмет бәріңе, жұмысқа сәттілік!"
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Рақмет, сау болыңыздар!"
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "жалпы сатылым он екі миллион төрт жүз мың теңге болды",
+   "turn": 6,
+   "summary_en": "Last week's total sales were twelve million four hundred thousand tenge.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "көтерме сатып алушыларға он пайыз жеңілдік берсек қайтеді",
+   "turn": 8,
+   "summary_en": "Daniyar proposed a ten percent discount for wholesale buyers; it was rejected as too high and replaced by seven percent.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "көтерме клиенттерге жеті пайыз жеңілдік береміз",
+   "turn": 12,
+   "summary_en": "Wholesale clients will get a seven percent discount, no more.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "сен жаңа баға тізімін сәрсенбіге дейін дайындап берші",
+   "turn": 14,
+   "summary_en": "Aigul prepares the new price list by Wednesday.",
+   "owner": "Айгүл",
+   "deadline_words": "сәрсенбіге дейін"
+  },
+  {
+   "kind": "fact",
+   "anchor": "қазір үш жүз елу қорап шай қалды",
+   "turn": 17,
+   "summary_en": "Three hundred fifty boxes of tea are left in the warehouse.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "сен қойманың толық есебін жұма күні түске дейін маған жібер",
+   "turn": 20,
+   "summary_en": "Nurlan sends the full warehouse report to Erlan by Friday noon.",
+   "owner": "Нұрлан",
+   "deadline_words": "жұма күні түске дейін"
+  },
+  {
+   "kind": "fact",
+   "anchor": "көрмеге қатысу жарнасы сексен мың теңге екен",
+   "turn": 25,
+   "summary_en": "The exhibition participation fee is eighty thousand tenge.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "Ендеше шештік, биыл Қарағандыдағы көрмеге қатысамыз",
+   "turn": 29,
+   "summary_en": "The company will take part in the Karaganda exhibition this year.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Көрмеге Нұрланды жіберейік, ол тауарды жақсы біледі",
+   "turn": 30,
+   "summary_en": "Daniyar proposed sending Nurlan to the exhibition; rejected because he must stay at the warehouse, and Saule goes instead.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "Сәуле, көрмеге сен барасың",
+   "turn": 35,
+   "summary_en": "Saule (not Nurlan) will represent the company at the exhibition.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "өтінімді де жиырма бесінші желтоқсанға дейін өзің жіберіп қой",
+   "turn": 35,
+   "summary_en": "Saule submits the exhibition application by the twenty-fifth of December.",
+   "owner": "Сәуле",
+   "deadline_words": "жиырма бесінші желтоқсанға дейін"
+  },
+  {
+   "kind": "fact",
+   "anchor": "«Нұр Маркет» дүкені ақшасын әлі төлемепті ғой",
+   "turn": 37,
+   "summary_en": "The shop Nur Market has still not paid what it owes.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "директорына өзің қоңырау шалып, қарыздың жайын анықташы",
+   "turn": 39,
+   "summary_en": "Daniyar calls the director of Nur Market to clarify the unpaid debt (no deadline given).",
+   "owner": "Данияр",
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "келесі аптадан бастап жиналысты дүйсенбі таңғы тоғызда өткіземіз",
+   "turn": 45,
+   "summary_en": "Starting next week the weekly meeting moves to Monday at nine in the morning.",
+   "owner": null,
+   "deadline_words": null
+  }
+ ]
+}

@@ -1,0 +1,343 @@
+{
+ "id": "kk-2-1",
+ "language": "kk",
+ "setting": "a software project stand-up and planning meeting",
+ "checked": true,
+ "checker_problems": [
+  "All 12 anchors are verbatim from a single turn and each occurs once; no anchor fixes needed.",
+  "No digits in the turns.",
+  "Added one missing fact: the bank has not yet provided the test keys ('Банк бізге әлі тест кілттерін берген жоқ'). It is the stated reason for postponing the payment module and was not in the key.",
+  "Timur's deadline 'ертең кешке дейін' is not assigned by Арман; Тимур states it himself in the next turn ('ертең кешке дейін жауабын аламын'). It is valid as a self-committed deadline, but it sits outside the anchor turn.",
+  "Nurlan's bug-fix task has no deadline said in the script; null is correct.",
+  "Not added as a separate trap: Жанар's wish to start the payment module today is overridden by the postponement decision, which the existing decision item already covers."
+ ],
+ "language_note": "The Kazakh is natural spoken style and correctly spelled. No clear spelling or grammar mistakes found. The idiom 'бүге-шігесіне дейін' is correct. Terms such as 'көрсетілім' (demo), 'шығарылым' (release) and 'сыртқы интерфейстің құжаттамасы' (API documentation) are slightly bookish calques but acceptable. 'Спринт', 'регрессиялық тест' and 'модуль' are normal loanwords, not Russian code-switching.",
+ "turns": [
+  {
+   "speaker": "Арман",
+   "text": "Сәлем бәріне! Естіліп тұр ма мені, дыбыс дұрыс па?"
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Сәлем, Арман, жақсы естіліп тұр, бәрі дұрыс."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Сәлем! Менде камера қосылмай жатыр, бірақ сендерді естіп тұрмын."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Сәлеметсіздер ме. Алматыда таңнан бері қар жауып тұр, сендерде қалай?"
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Астанада аяз, далаға шыққың келмейді, шынымды айтсам."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Иә, қыс қой, не істейсің. Жарайды, бастайық. Мадина, тестілеуден не жаңалық?"
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Өткен спринтте тестілеуде қырық жеті қате тіркелді, бірақ көбі ұсақ-түйек."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Қырық жеті, аз емес екен. Ең қиыны қайсы?"
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Ең жаманы тіркелу бетінде, телефон нөмірін енгізгенде форма қатып қалады."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Ә, оны білемін, тексеру ережесінде қате бар, менің кодым ғой."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Онда, Нұрлан, тіркелу бетіндегі сол қатені өзің жөндеп шық."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Жақсы, аламын оны, бүге-шігесіне дейін қарап шығамын."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Жанар, сенде не болып жатыр, не бітті?"
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Мен кеше хабарландыру сервисін бітірдім, бүгін төлем модуліне кіріскім келіп отыр."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Тоқта, төлем модулі туралы айтайын деп едім. Банк бізге әлі тест кілттерін берген жоқ."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Онда қалай істейміз, кілтсіз ештеңе тексере алмаймыз ғой?"
+  },
+  {
+   "speaker": "Арман",
+   "text": "Менің ойымша, оны бұл спринтке алудың мәні жоқ."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Келісемін, эм, тапсырыс беруші де асықтырып жатқан жоқ."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Жарайды, шештік: төлем модулін осы спринттен алып тастап келесі спринтке қалдырамыз."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Жақсы, онда мен тізімнен басқа тапсырма таңдап аламын."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Айтпақшы, сыртқы интерфейстің құжаттамасы әлі жоқ. Оны Нұрлан жазып берсе қайтеді деп ойлаймын."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Ой, мен үлгермеймін, оның үстіне сервер жағын жақсы білмеймін."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Мен жазайын, бәрібір ол сервисті басынан аяғына дейін өзім жасадым ғой."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Дұрыс айтасың. Онда құжаттаманы Жанар сәрсенбінің кешіне дейін жазып бітіреді."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Жарайды, сәрсенбіге үлгеремін, көп жұмыс емес."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Тағы бір жаңалық бар. Тапсырыс берушіге көрсетілім он бесінші қаңтарға белгіленді."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Он бесі ме? Мерекеден кейін бірден ғой, уақыт тығыз екен."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Иә, сондықтан шығарылымды созбайық. Осы жұма күні кешке шығарып жіберсек деймін."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Жұма кешке ме? Жоқ, өтінемін, демалыста бірдеңе бұзылса кім жөндейді?"
+  },
+  {
+   "speaker": "Арман",
+   "text": "Мадинаның айтқаны орынды, жұмада шығармаймыз, бұл баяғыдан келе жатқан ереже ғой."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Жақсы, жақсы, көндім. Онда қашан шығарамыз?"
+  },
+  {
+   "speaker": "Арман",
+   "text": "Шығарылымды келесі дүйсенбі күні таңғы онда жасаймыз, бәрі орнында болады."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Дүйсенбі дұрыс, мен қолдаймын."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Маған да ыңғайлы, бірақ оған дейін бәрін толық тексеріп шығуым керек."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Иә, Мадина, регрессиялық тестті жұма күні түске дейін аяқтап қой."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Жарайды, жұма түске дейін бітіремін."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Айтпақшы, тест ортасы тағы баяу істеп тұр. Беттер әрең ашылады."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Сервердің жады жетпейді, жаңасын алу керек шығар."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Қанша тұрады екен ол, білдің бе?"
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Қарадым, жаңа сервер айына жүз жиырма мың теңге тұрады."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Хм, қымбат емес, бірақ қаржы бөлімінің келісімі керек болады."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Тимур, онда сен сервердің бюджетін қаржы бөлімімен келісіп берші."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Жақсы, ертең кешке дейін жауабын аламын."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Керемет. Соңғы мәселе, код шолуы. Өткен жолы тексерілмеген код негізгі тармаққа түсіп кетті."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Иә, ол менен кетті, кешіріңдер, асығып жібердім."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Бір адам қараса жеткілікті ме, әлде көбірек керек пе?"
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Екеу болғаны сенімдірек, меніңше."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Мен де солай ойлаймын. Бұдан былай әр өзгерісті кемінде екі адам қарап бекітеді, келістік пе?"
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Келістік, әділ шешім."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Иә, мен қарсы емеспін."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Маған да жарайды."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Онда осымен бітірейік. Тағы сұрақ бар ма?"
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Жоқ, менде сұрақ жоқ, бәрі түсінікті."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Рақмет бәріне, жақсы күн тілеймін!"
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Сау болыңдар, келесі кездескенше!"
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "Өткен спринтте тестілеуде қырық жеті қате тіркелді",
+   "turn": 6,
+   "summary_en": "Forty-seven bugs were logged in testing during the last sprint.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "тіркелу бетіндегі сол қатені өзің жөндеп шық",
+   "turn": 10,
+   "summary_en": "Nurlan must fix the bug on the registration page where the form freezes on phone number entry.",
+   "owner": "Нұрлан",
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "Банк бізге әлі тест кілттерін берген жоқ",
+   "turn": 14,
+   "summary_en": "The bank has not yet provided the test keys, so the payment module cannot be tested.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "төлем модулін осы спринттен алып тастап келесі спринтке қалдырамыз",
+   "turn": 18,
+   "summary_en": "The payment module is removed from this sprint and postponed to the next sprint.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Оны Нұрлан жазып берсе қайтеді деп ойлаймын",
+   "turn": 20,
+   "summary_en": "Nurlan was proposed to write the external interface documentation, but this was rejected and Zhanar took it instead.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "құжаттаманы Жанар сәрсенбінің кешіне дейін жазып бітіреді",
+   "turn": 23,
+   "summary_en": "Zhanar must finish writing the external interface documentation by Wednesday evening.",
+   "owner": "Жанар",
+   "deadline_words": "сәрсенбінің кешіне дейін"
+  },
+  {
+   "kind": "fact",
+   "anchor": "Тапсырыс берушіге көрсетілім он бесінші қаңтарға белгіленді",
+   "turn": 25,
+   "summary_en": "The demo for the client is scheduled for the fifteenth of January.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Осы жұма күні кешке шығарып жіберсек деймін",
+   "turn": 27,
+   "summary_en": "Releasing this Friday evening was proposed and rejected; the release was set for next Monday morning instead.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "Шығарылымды келесі дүйсенбі күні таңғы онда жасаймыз",
+   "turn": 31,
+   "summary_en": "The release will be done next Monday at ten in the morning.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "регрессиялық тестті жұма күні түске дейін аяқтап қой",
+   "turn": 34,
+   "summary_en": "Madina must complete the regression testing by Friday noon.",
+   "owner": "Мадина",
+   "deadline_words": "жұма күні түске дейін"
+  },
+  {
+   "kind": "fact",
+   "anchor": "жаңа сервер айына жүз жиырма мың теңге тұрады",
+   "turn": 39,
+   "summary_en": "A new server costs one hundred and twenty thousand tenge per month.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "сен сервердің бюджетін қаржы бөлімімен келісіп берші",
+   "turn": 41,
+   "summary_en": "Timur must get the server budget approved by the finance department; he commits to having the answer by tomorrow evening.",
+   "owner": "Тимур",
+   "deadline_words": "ертең кешке дейін"
+  },
+  {
+   "kind": "decision",
+   "anchor": "әр өзгерісті кемінде екі адам қарап бекітеді",
+   "turn": 47,
+   "summary_en": "From now on every code change must be reviewed and approved by at least two people.",
+   "owner": null,
+   "deadline_words": null
+  }
+ ]
+}

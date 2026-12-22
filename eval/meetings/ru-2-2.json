@@ -1,0 +1,359 @@
+{
+ "id": "ru-2-2",
+ "language": "ru",
+ "setting": "a procurement committee discussing supplier offers",
+ "checked": true,
+ "checker_problems": [
+  "All 12 anchors are verbatim from a single turn and each occurs once; no digits in any turn.",
+  "All kinds, owners and deadlines in the key match the script. The numbers are consistent: twenty laptops at the quoted price exceed the budget by more than a million, fifteen fit.",
+  "Missing trap added: Marat suggested going with the cheaper 'Орда Трейд' ('я бы, если честно, смотрел на них') and then withdrew it because of the forty-five-day delivery; 'Степь Техно' was chosen.",
+  "Missing facts added: fifteen people are joining per the department's request; the internal rule that a new supplier gets less than a third in advance.",
+  "The thirty percent prepayment is the committee's position and still needs the supplier's written confirmation (Dinara's task); the summary now says so.",
+  "Minor unkeyed items left out on purpose: 'Алтын Сервис' dropped for not meeting the technical specification, Dinara 'менеджеру позвоню прямо сегодня', 'Орда Трейд' contract has no late penalty. A tool that extracts them should not be penalised heavily."
+ ],
+ "language_note": "Russian only; not applicable. The Russian is natural and has no spelling mistakes.",
+ "turns": [
+  {
+   "speaker": "Асель",
+   "text": "Добрый день, коллеги. Все собрались? Айжан, вы с нами?"
+  },
+  {
+   "speaker": "Айжан",
+   "text": "Да, здравствуйте, я здесь, просто тихо сижу."
+  },
+  {
+   "speaker": "Марат",
+   "text": "Добрый день. Чай кто-нибудь будет? Я только что заварил."
+  },
+  {
+   "speaker": "Серик",
+   "text": "Спасибо, не откажусь. Здравствуйте всем."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Давайте к делу. Ноутбуки для нового отдела. Динара, расскажите, что нам пришло."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Пришли предложения от трёх компаний: «Степь Техно», «Алтын Сервис» и «Орда Трейд»."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Марат, напомните нам рамки, пожалуйста."
+  },
+  {
+   "speaker": "Марат",
+   "text": "Бюджет закупки у нас четыре миллиона пятьсот тысяч тенге, и ни тенге больше."
+  },
+  {
+   "speaker": "Динара",
+   "text": "«Алтын Сервис» сразу мимо, у них модель слабее, чем в техническом задании."
+  },
+  {
+   "speaker": "Серик",
+   "text": "Да, я смотрел, там памяти мало, нам не подходит."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Хорошо, значит, остаются двое."
+  },
+  {
+   "speaker": "Динара",
+   "text": "«Степь Техно» даёт цену двести девяносто тысяч тенге за один ноутбук."
+  },
+  {
+   "speaker": "Марат",
+   "text": "А «Орда Трейд» дешевле, я бы, если честно, смотрел на них."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Дешевле, да, но срок поставки у «Орда Трейд» сорок пять дней."
+  },
+  {
+   "speaker": "Серик",
+   "text": "Это долго, люди выходят уже в январе. На чём им работать?"
+  },
+  {
+   "speaker": "Марат",
+   "text": "Хм, да, тогда экономия того не стоит."
+  },
+  {
+   "speaker": "Айжан",
+   "text": "И у них в договоре нет штрафа за просрочку, я бы поосторожничала."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Тогда голосуем. Кто за «Степь Техно»?"
+  },
+  {
+   "speaker": "Серик",
+   "text": "Я за."
+  },
+  {
+   "speaker": "Динара",
+   "text": "За."
+  },
+  {
+   "speaker": "Марат",
+   "text": "Ладно, я тоже за."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Принято: поставщиком выбираем компанию «Степь Техно»."
+  },
+  {
+   "speaker": "Серик",
+   "text": "Теперь количество. Я предлагаю взять сразу двадцать ноутбуков, с запасом на рост."
+  },
+  {
+   "speaker": "Марат",
+   "text": "Подождите, столько в бюджет не влезает, я же только что сумму называл."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Да, там перебор больше миллиона получается."
+  },
+  {
+   "speaker": "Серик",
+   "text": "А, ну да, не посчитал. А сколько человек точно выходит?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "По заявке отдела — пятнадцать человек."
+  },
+  {
+   "speaker": "Марат",
+   "text": "Вот на столько денег как раз хватает."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Значит, запас не берём и закупаем ровно пятнадцать ноутбуков."
+  },
+  {
+   "speaker": "Серик",
+   "text": "Согласен, запас потом отдельно обсудим."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Дальше условия оплаты. Динара?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Они просят половину вперёд. Я предлагаю согласиться на предоплату пятьдесят процентов от суммы."
+  },
+  {
+   "speaker": "Айжан",
+   "text": "Я против, это большой риск, мы с ними раньше не работали."
+  },
+  {
+   "speaker": "Марат",
+   "text": "Поддерживаю. По нашим правилам новому поставщику вперёд даём меньше трети."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Ну, хорошо, попробую сторговаться, думаю, пойдут навстречу."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Тогда фиксируем предоплату тридцать процентов и остаток после поставки."
+  },
+  {
+   "speaker": "Марат",
+   "text": "Так намного спокойнее."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Динара, запросите у них письменное подтверждение цены и новых условий до среды."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Хорошо, напишу, а менеджеру позвоню прямо сегодня."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Айжан, с вас договор."
+  },
+  {
+   "speaker": "Айжан",
+   "text": "Да, я подготовлю проект договора до двадцать шестого декабря."
+  },
+  {
+   "speaker": "Асель",
+   "text": "И штраф за просрочку обязательно включите."
+  },
+  {
+   "speaker": "Айжан",
+   "text": "Конечно, это будет первым пунктом."
+  },
+  {
+   "speaker": "Серик",
+   "text": "Можно ещё? Я бы хотел посмотреть один образец руками, прежде чем платить."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Разумно. Серик, тогда проверьте тестовый образец и напишите заключение."
+  },
+  {
+   "speaker": "Серик",
+   "text": "Сделаю, как только привезут."
+  },
+  {
+   "speaker": "Марат",
+   "text": "А оплату когда проводить? Год ведь закрывается."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Марат, согласуйте, пожалуйста, платёж с казначейством до тридцатого декабря."
+  },
+  {
+   "speaker": "Марат",
+   "text": "Эм, впритык, конечно, но успею."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Что-нибудь ещё?"
+  },
+  {
+   "speaker": "Айжан",
+   "text": "У меня всё."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Вопросов нет."
+  },
+  {
+   "speaker": "Серик",
+   "text": "Всё ясно."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Тогда спасибо, коллеги, всем хорошего дня."
+  },
+  {
+   "speaker": "Марат",
+   "text": "Спасибо, до свидания."
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "Бюджет закупки у нас четыре миллиона пятьсот тысяч тенге",
+   "turn": 7,
+   "summary_en": "The procurement budget is four million five hundred thousand tenge.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "цену двести девяносто тысяч тенге за один ноутбук",
+   "turn": 11,
+   "summary_en": "Step Techno offers a price of two hundred ninety thousand tenge per laptop.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "я бы, если честно, смотрел на них",
+   "turn": 12,
+   "summary_en": "Marat suggested going with the cheaper Orda Trade; he withdrew it because of the long delivery time, and Step Techno was chosen instead.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "срок поставки у «Орда Трейд» сорок пять дней",
+   "turn": 13,
+   "summary_en": "Orda Trade's delivery time is forty-five days.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "поставщиком выбираем компанию «Степь Техно»",
+   "turn": 21,
+   "summary_en": "The committee selects Step Techno as the supplier.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "предлагаю взять сразу двадцать ноутбуков",
+   "turn": 22,
+   "summary_en": "Serik proposed buying twenty laptops with a reserve; rejected because it exceeds the budget, and fifteen were agreed instead.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "По заявке отдела — пятнадцать человек",
+   "turn": 26,
+   "summary_en": "According to the department's request, fifteen people are joining.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "запас не берём и закупаем ровно пятнадцать ноутбуков",
+   "turn": 28,
+   "summary_en": "The committee will buy exactly fifteen laptops, with no reserve.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "согласиться на предоплату пятьдесят процентов от суммы",
+   "turn": 31,
+   "summary_en": "Dinara proposed agreeing to a fifty percent prepayment; rejected as too risky and replaced with thirty percent.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "новому поставщику вперёд даём меньше трети",
+   "turn": 33,
+   "summary_en": "Internal rule: a new supplier is paid less than a third in advance.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "фиксируем предоплату тридцать процентов и остаток после поставки",
+   "turn": 35,
+   "summary_en": "Payment terms are fixed at thirty percent prepayment with the remainder after delivery (to be confirmed in writing by the supplier).",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "письменное подтверждение цены и новых условий до среды",
+   "turn": 37,
+   "summary_en": "Dinara must request written confirmation of the price and new terms from the supplier by Wednesday.",
+   "owner": "Динара",
+   "deadline_words": "до среды"
+  },
+  {
+   "kind": "task",
+   "anchor": "я подготовлю проект договора до двадцать шестого декабря",
+   "turn": 40,
+   "summary_en": "Aizhan must prepare the draft contract (including a late-delivery penalty) by the twenty-sixth of December.",
+   "owner": "Айжан",
+   "deadline_words": "до двадцать шестого декабря"
+  },
+  {
+   "kind": "task",
+   "anchor": "проверьте тестовый образец и напишите заключение",
+   "turn": 44,
+   "summary_en": "Serik must check a test sample laptop and write a conclusion (no deadline stated).",
+   "owner": "Серик",
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "платёж с казначейством до тридцатого декабря",
+   "turn": 47,
+   "summary_en": "Marat must get the payment approved by the treasury by the thirtieth of December.",
+   "owner": "Марат",
+   "deadline_words": "до тридцатого декабря"
+  }
+ ]
+}

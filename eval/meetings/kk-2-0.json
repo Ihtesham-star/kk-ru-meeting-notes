@@ -1,0 +1,334 @@
+{
+ "id": "kk-2-0",
+ "language": "kk",
+ "setting": "a clinic department morning meeting",
+ "checked": true,
+ "checker_problems": [
+  "All 12 anchors are verbatim from a single turn and each occurs once; no anchor fixes needed.",
+  "No digits in the turns.",
+  "The annual report task's deadline ('Келесі дүйсенбіге дейін') is said two turns after the anchor turn, in a separate turn by Гүлнар. The key is valid, but a checker that looks for the deadline only in the anchor turn will miss it.",
+  "Not added to the key, judged too soft: Гүлнар's remark that today's discharges should be processed earlier ('Бүгін шығарылатын науқастарды ертерек рәсімдеу керек') has no owner and no explicit agreement.",
+  "The broken call button in ward two is covered by Сәуле's task summary, so it was not added as a separate fact."
+ ],
+ "language_note": "The Kazakh is natural spoken style and correctly spelled, with correct Kazakh letters throughout. No clear spelling or grammar mistakes found. 'Рақмет' follows current orthography. The fillers 'эм' and 'Хм' are hesitation sounds, not errors.",
+ "turns": [
+  {
+   "speaker": "Гүлнар",
+   "text": "Қайырлы таң, әріптестер! Бәрі жиналды ма, бастай берейік пе?"
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Қайырлы таң, Гүлнар апай. Сәуле ғана кешігіп жатыр, қазір келіп қалар."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Келдім, келдім, кешіріңіздер! Лифт тағы істемей тұр екен, баспалдақпен жүгіріп шықтым."
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Ол лифт аптасына бір бұзылады, үйреніп кеттік қой."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Ештеңе етпес, отыр, деміңді ал. Данияр, түнгі кезекшілік қалай өтті?"
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Жалпы тыныш болды, бірақ ұйықтаған жоқпыз. Түнде қабылдау бөлімінен он екі науқас түсті."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Он екі ме? Бір түнге көп екен. Орын жетті ме өзі?"
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Әзер жетті. Бөлімде қырық төсек бар, қазір оның отыз жетісі бос емес."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Түсінікті. Бүгін шығарылатын науқастарды ертерек рәсімдеу керек онда, әйтпесе орын қалмайды."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Иә, менде бірнеше адам шығуға дайын тұр, жағдайлары жақсы."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Жақсы. Енді таңғы аралау туралы айтайын. Тоғызда бастасақ, ештеңеге үлгермей жүрміз ғой."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Рас айтасыз, зертханаға қан тапсыратын науқастар үнемі кешігіп қалады."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Сондықтан ертеңнен бастап таңғы аралауды сегіз жарымда бастаймыз, келісесіздер ме?"
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Келісемін, маған ерте бастаған тіпті ыңғайлы."
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Мейірбикелер де қарсы емес, кеше өзара сөйлестік, бәрі келісті."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Тамаша, онда шешілді. Айгерім, дәрі-дәрмек жағы қалай болып жатыр?"
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Таңу материалы азайып қалды, эм, шприц те көпке жетпейді-ау деймін."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Онда, Айгерім, тапсырысты бейсенбіге дейін дәріханаға жіберіп қойшы."
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Жақсы, бейсенбіге дейін жіберемін, тізімі дайын тұр."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Келесі мәселе, жаңа инфузиялық сорғылар бойынша оқыту. Сәрсенбі күні сағат екіде өткізсек қалай болады?"
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Сәрсенбіде болмайды-ау, ол күні екпе кабинетінде жұмыс өте көп."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Менде де сәрсенбіде кеңес бар, өкінішке қарай келе алмаймын."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Хм, жарайды, түсіндім. Онда жұмаға ауыстырайық па?"
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Жұма дұрыс, түстен кейін бәріміз де бос боламыз."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Келістік, оқытуды жұма күні сағат үште мәжіліс залында өткіземіз."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Жақсы, мен де қатысамын, сорғыны әлі көрген жоқпын."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Мен де келемін, жаңа аппаратты үйренгім келеді."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Данияр, сенде қаңтар айының кезекшілік кестесі де бар ғой. Оны жиырма екінші желтоқсанға дейін бере аласың ба?"
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Жиырма екісіне үлгермеймін, шынымды айтсам. Кейбір дәрігерлер демалысын әлі нақтылаған жоқ."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Қашан үлгересің сонда, нақты айтшы?"
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Жиырма бесіне дейін уақыт берсеңіз, анық бітіремін."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Жарайды, көндім. Данияр кестені жиырма бесінші желтоқсанға дейін дайындап маған тапсырады."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Рақмет, Гүлнар апай, дәл солай істеймін."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Айтпақшы, екінші палатада шақыру түймесі істемейді, науқастар шағымданып жатыр."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Солай ма? Қашаннан бері істемейді?"
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Кешеден бері сияқты, нақты білмеймін, түнгі ауысым айтты."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Сәуле, онда сен техникке өзің хабарлап жөндетіп алшы."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Жақсы, айтамын, өзім қадағалаймын."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Гүлнар апай, тексеру қашан болады еді? Мен ұмытып қалыппын."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Тексеру комиссиясы жиырма сегізінші желтоқсанда келеді, бас дәрігер кеше растады."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Ой, уақыт аз қалыпты ғой, тез өтіп кетті."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Иә. Сондықтан, Ерлан, бөлімнің жылдық есебін сен дайындайсың."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Түсіндім. Қай күнге дейін керек?"
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Келесі дүйсенбіге дейін үстелімде жатсын, мен алдын ала оқып шығамын."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Жақсы, дүйсенбіге үлгеремін деп ойлаймын."
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Тағы бір сұрақ бар. Мерекеде келушілерді қалай кіргіземіз? Былтыр у-шу болды ғой."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Иә, есімде, дәліз толып кеткен. Қандай ұсыныс бар?"
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Күн сайын белгілі бір уақытта ғана рұқсат берсек деймін."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Дұрыс, кешкі уақыт болсын, адамдар жұмыстан кейін келеді ғой."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Онда мереке күндері келушілерге тек кешкі бестен жетіге дейін рұқсат береміз."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Жақсы, түсінікті, науқастарға да тыныш болады."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Басқа сұрақ бар ма, әріптестер?"
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Жоқ сияқты, бәрін талқыладық."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Онда бәріңізге рақмет, жұмысқа кірісейік. Күндеріңіз сәтті өтсін!"
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Рақмет, сізге де сәтті күн!"
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "Түнде қабылдау бөлімінен он екі науқас түсті",
+   "turn": 5,
+   "summary_en": "Twelve patients were admitted from the admissions unit overnight.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "қазір оның отыз жетісі бос емес",
+   "turn": 7,
+   "summary_en": "Thirty-seven of the department's forty beds are currently occupied.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "таңғы аралауды сегіз жарымда бастаймыз",
+   "turn": 12,
+   "summary_en": "Starting tomorrow the morning ward round begins at half past eight instead of nine.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "тапсырысты бейсенбіге дейін дәріханаға жіберіп қойшы",
+   "turn": 17,
+   "summary_en": "Aigerim must send the medicines and supplies order to the pharmacy by Thursday.",
+   "owner": "Айгерім",
+   "deadline_words": "бейсенбіге дейін"
+  },
+  {
+   "kind": "trap",
+   "anchor": "Сәрсенбі күні сағат екіде өткізсек қалай болады",
+   "turn": 19,
+   "summary_en": "Holding the infusion pump training on Wednesday at two o'clock was proposed and rejected; it was moved to Friday at three.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "оқытуды жұма күні сағат үште мәжіліс залында өткіземіз",
+   "turn": 24,
+   "summary_en": "The infusion pump training will be held on Friday at three o'clock in the meeting hall.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Оны жиырма екінші желтоқсанға дейін бере аласың ба",
+   "turn": 27,
+   "summary_en": "A deadline of the twenty-second of December for the January duty schedule was proposed and rejected; it was replaced by the twenty-fifth of December.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "Данияр кестені жиырма бесінші желтоқсанға дейін дайындап маған тапсырады",
+   "turn": 31,
+   "summary_en": "Daniyar must prepare the January duty schedule and hand it to Gulnar by the twenty-fifth of December.",
+   "owner": "Данияр",
+   "deadline_words": "жиырма бесінші желтоқсанға дейін"
+  },
+  {
+   "kind": "task",
+   "anchor": "онда сен техникке өзің хабарлап жөндетіп алшы",
+   "turn": 36,
+   "summary_en": "Saule must report the broken call button in ward two to the technician and get it repaired.",
+   "owner": "Сәуле",
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "Тексеру комиссиясы жиырма сегізінші желтоқсанда келеді",
+   "turn": 39,
+   "summary_en": "The inspection commission arrives on the twenty-eighth of December.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "бөлімнің жылдық есебін сен дайындайсың",
+   "turn": 41,
+   "summary_en": "Yerlan must prepare the department's annual report by next Monday.",
+   "owner": "Ерлан",
+   "deadline_words": "Келесі дүйсенбіге дейін"
+  },
+  {
+   "kind": "decision",
+   "anchor": "келушілерге тек кешкі бестен жетіге дейін рұқсат береміз",
+   "turn": 49,
+   "summary_en": "On holiday days visitors are allowed only from five to seven in the evening.",
+   "owner": null,
+   "deadline_words": null
+  }
+ ]
+}

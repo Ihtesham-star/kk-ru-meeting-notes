@@ -1,0 +1,350 @@
+{
+ "id": "ru-1-2",
+ "language": "ru",
+ "setting": "a phone call between a logistics manager and a client about a delayed delivery",
+ "checked": true,
+ "checker_problems": [
+  "All 12 key anchors are verbatim from a single turn and occur once; kinds, owners and deadlines match the script.",
+  "No digits in the turns.",
+  "Missing from key: the fact that the truck broke down near Taraz and waited for a spare part (the cause of the delay). Added.",
+  "Missing from key: Arman's commitment to put a second driver on the truck so it drives without stops (no deadline said). Added as a task.",
+  "Minor, not added: the client accepts deliveries on Saturday but not on Sunday; the waybill originally listed the client's warehouse (replaced by the site, already covered by the decision item)."
+ ],
+ "language_note": "Russian only; Kazakh check not applicable. Russian is natural.",
+ "turns": [
+  {
+   "speaker": "Арман",
+   "text": "Алло, добрый день! Компания «Тулпар Логистик», Арман слушает."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Здравствуйте, Арман. Это Динара из «Керемет Строй». Узнали?"
+  },
+  {
+   "speaker": "Арман",
+   "text": "Конечно, Динара, здравствуйте. Как ваши дела?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Дела были бы лучше, если бы груз приехал. Я по этому поводу и звоню."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Да-да, я понимаю. Я как раз сам собирался вам набрать."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Ну вот, я опередила. Арман, где наша машина? Обещали ещё на той неделе."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Сейчас, секунду, открою программу... Так. Машина вышла из Шымкента девятого декабря, это я вижу."
+  },
+  {
+   "speaker": "Динара",
+   "text": "И что? Уже сколько дней прошло с тех пор."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Да. Она встала под Таразом, поломка, долго ждали запчасть."
+  },
+  {
+   "speaker": "Динара",
+   "text": "А почему мне никто не сообщил? Я узнаю об этом только сейчас."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Это наша вина, тут я не спорю. Извините, пожалуйста."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Извинения — это хорошо, но у меня там весь заказ. В машине двенадцать паллет утеплителя для объекта."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Да, всё на месте, груз цел, я уточнял у водителя."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Хоть это радует. Когда привезёте?"
+  },
+  {
+   "speaker": "Арман",
+   "text": "Машину уже починили. По моим расчётам, мы сможем привезти груз в понедельник утром."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Нет, понедельник мне не подходит. Бригада уже выходит на монтаж, им нечем будет работать."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Понял. Хм... Дайте подумать. А в выходные вы принимаете?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "В субботу принимаем, в воскресенье нет."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Тогда я поставлю второго водителя, поедут без остановок. Должны успеть раньше."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Точно успеете? Мне нужно в первой половине дня, потом люди уйдут."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Успеем. Давайте зафиксируем: груз привозим в субботу до двенадцати часов дня."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Хорошо, договорились."
+  },
+  {
+   "speaker": "Арман",
+   "text": "И ещё вопрос — куда везти? В накладной стоит ваш склад."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Ой, нет, на склад уже не надо. Лишняя перегрузка, времени нет."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Тогда сразу на стройку?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Да, давайте туда, там и разгрузим."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Хорошо, значит, везём груз прямо на объект вместо склада."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Да, так."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Динара, пришлите мне тогда точный адрес и схему проезда в течение часа, я передам водителю."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Пришлю, сейчас договорим и отправлю."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Спасибо. А на стройку машину просто так пустят?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Нет, там охрана, нужен пропуск."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Динара, тогда закажите, пожалуйста, пропуск на нашу машину у охраны."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Закажу. Только мне для этого нужны данные."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Конечно, какие именно?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Арман, пришлите мне номер машины и телефон водителя сегодня до шести вечера."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Отправлю, всё будет у вас."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Теперь про деньги. Мы из-за вас потеряли несколько дней."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Понимаю. Напомню, доставка по договору стоит триста восемьдесят тысяч тенге."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Да, я помню сумму."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Я могу предложить вам скидку двадцать тысяч тенге за задержку."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Двадцать? Арман, это несерьёзно. У меня бригада простаивала."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Ну... а на какую сумму вы рассчитываете?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Минимум пятьдесят."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Пятьдесят... Ладно. Такую сумму я могу подтвердить сам, без директора."
+  },
+  {
+   "speaker": "Динара",
+   "text": "То есть мы договорились, я правильно поняла?"
+  },
+  {
+   "speaker": "Арман",
+   "text": "Да, решено: делаем скидку пятьдесят тысяч тенге на эту доставку."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Хорошо. Но мне нужно это письменно, для бухгалтерии."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Разумеется."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Арман, отправьте мне официальное письмо о скидке завтра до обеда."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Сделаю, письмо будет."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Ладно. Надеюсь, в этот раз без сюрпризов."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Без сюрпризов. Ещё раз извините за ситуацию, Динара."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Хорошо, Арман. Жду данные по водителю. До свидания."
+  },
+  {
+   "speaker": "Арман",
+   "text": "До свидания, хорошего дня!"
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "Машина вышла из Шымкента девятого декабря",
+   "turn": 6,
+   "summary_en": "The truck left Shymkent on the ninth of December.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "Она встала под Таразом, поломка, долго ждали запчасть",
+   "turn": 8,
+   "summary_en": "The truck broke down near Taraz and waited a long time for a spare part; this caused the delay.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "В машине двенадцать паллет утеплителя для объекта",
+   "turn": 11,
+   "summary_en": "The truck carries twelve pallets of insulation for the client's site.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "мы сможем привезти груз в понедельник утром",
+   "turn": 14,
+   "summary_en": "Arman proposed delivering on Monday morning; Dinara rejected it because the crew starts installation then, and delivery was moved to Saturday before noon.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "я поставлю второго водителя, поедут без остановок",
+   "turn": 18,
+   "summary_en": "Arman is to assign a second driver so the truck drives without stops and arrives earlier (no deadline given).",
+   "owner": "Арман",
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "груз привозим в субботу до двенадцати часов дня",
+   "turn": 20,
+   "summary_en": "The cargo will be delivered on Saturday before twelve noon.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "везём груз прямо на объект вместо склада",
+   "turn": 26,
+   "summary_en": "The cargo will be delivered directly to the construction site instead of the warehouse.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "точный адрес и схему проезда в течение часа",
+   "turn": 28,
+   "summary_en": "Dinara is to send the exact site address and route map within an hour.",
+   "owner": "Динара",
+   "deadline_words": "в течение часа"
+  },
+  {
+   "kind": "task",
+   "anchor": "пропуск на нашу машину у охраны",
+   "turn": 32,
+   "summary_en": "Dinara is to order an entry pass for the truck from site security (no deadline given).",
+   "owner": "Динара",
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "номер машины и телефон водителя сегодня до шести вечера",
+   "turn": 35,
+   "summary_en": "Arman is to send the truck number and the driver's phone today before six in the evening.",
+   "owner": "Арман",
+   "deadline_words": "сегодня до шести вечера"
+  },
+  {
+   "kind": "fact",
+   "anchor": "доставка по договору стоит триста восемьдесят тысяч тенге",
+   "turn": 38,
+   "summary_en": "The delivery costs three hundred eighty thousand tenge under the contract.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "предложить вам скидку двадцать тысяч тенге за задержку",
+   "turn": 40,
+   "summary_en": "Arman offered a twenty thousand tenge discount for the delay; Dinara rejected it as too little and it was replaced by fifty thousand tenge.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "делаем скидку пятьдесят тысяч тенге на эту доставку",
+   "turn": 46,
+   "summary_en": "A discount of fifty thousand tenge is agreed for this delivery.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "официальное письмо о скидке завтра до обеда",
+   "turn": 49,
+   "summary_en": "Arman is to send an official letter confirming the discount tomorrow before lunch.",
+   "owner": "Арман",
+   "deadline_words": "завтра до обеда"
+  }
+ ]
+}

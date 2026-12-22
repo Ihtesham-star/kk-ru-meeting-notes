@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kazakh-Russian meeting notes</title>
+<style>
+  :root { --bg:#f6f5f1; --card:#fff; --ink:#1d1d1b; --muted:#6b6a65; --line:#dedcd4; --accent:#1f5f5b; --accent-ink:#fff; --warn:#8a5a00; --hl:#fff3c4; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161716; --card:#1f201f; --ink:#ecebe6; --muted:#9a9993; --line:#343532; --accent:#5cc0b5; --accent-ink:#0d1f1d; --warn:#e2b458; --hl:#4a4320; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 system-ui, "Segoe UI", sans-serif; }
+  header { display:flex; align-items:baseline; gap:12px; padding:18px 24px 6px; }
+  h1 { font-size:20px; margin:0; } h2 { font-size:15px; margin:0 0 8px; } h3 { font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin:16px 0 6px; }
+  .sub { color:var(--muted); font-size:13px; } .grow { flex:1; }
+  main { display:grid; grid-template-columns: 300px 1fr; gap:16px; padding:12px 24px 40px; max-width:1500px; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
+  button, select, input[type=file] { font:inherit; color:inherit; }
+  button { background:var(--accent); color:var(--accent-ink); border:0; border-radius:7px; padding:8px 14px; cursor:pointer; }
+  button.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); padding:4px 9px; font-size:13px; }
+  button:disabled { opacity:.5; cursor:default; }
+  select { background:var(--card); border:1px solid var(--line); border-radius:7px; padding:6px 8px; width:100%; }
+  label { display:block; font-size:13px; color:var(--muted); margin:10px 0 4px; }
+  .row { display:flex; gap:8px; align-items:center; }
+  .job { padding:8px 10px; border-radius:7px; cursor:pointer; border:1px solid transparent; }
+  .job:hover { border-color:var(--line); } .job.on { background:var(--bg); border-color:var(--line); }
+  .job .n { font-size:14px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } .job .s { font-size:12px; color:var(--muted); }
+  .bar { height:6px; background:var(--line); border-radius:3px; overflow:hidden; margin:8px 0; } .bar i { display:block; height:100%; background:var(--accent); width:0; transition:width .3s; }
+  .cols { display:grid; grid-template-columns: 1fr 1fr; gap:16px; } @media (max-width: 1100px) { .cols { grid-template-columns: 1fr; } }
+  .scroll { max-height:62vh; overflow:auto; padding-right:6px; }
+  .seg { display:flex; gap:10px; padding:4px 6px; border-radius:6px; } .seg.on { background:var(--hl); }
+  .t { color:var(--accent); font-variant-numeric:tabular-nums; cursor:pointer; white-space:nowrap; font-size:13px; padding-top:1px; background:none; border:0; }
+  .item { padding:6px 0; border-bottom:1px solid var(--line); } .item:last-child { border:0; }
+  .q { color:var(--muted); font-size:13px; margin-top:2px; }
+  .tag { font-size:12px; color:var(--muted); }
+  .note { font-size:13px; color:var(--warn); border:1px solid var(--line); border-radius:7px; padding:6px 9px; margin-bottom:10px; }
+  .err { color:#b3261e; } audio { width:100%; margin:6px 0 10px; }
+  .stats { font-size:13px; color:var(--muted); margin-bottom:8px; }
+  a.dl { font-size:13px; color:var(--accent); margin-right:12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1 data-i="title"></h1><span class="sub" data-i="tagline"></span><span class="grow"></span>
+  <button class="ghost" id="lang"></button>
+</header>
+<main>
+  <div>
+    <div class="card">
+      <h2 data-i="new"></h2>
+      <input type="file" id="file" accept="audio/*,video/*,.mkv,.opus,.flac,.m4a">
+      <label data-i="minutesLang"></label>
+      <select id="mlang"><option value="ru">Русский</option><option value="kk">Қазақша</option></select>
+      <label class="row" style="color:inherit"><input type="checkbox" id="wantMin" checked> <span data-i="wantMin"></span></label>
+      <div style="margin-top:12px"><button id="go" data-i="go"></button></div>
+      <div class="sub" id="upmsg" style="margin-top:8px"></div>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h2 data-i="recordings"></h2>
+      <div id="jobs"></div>
+      <div class="sub" id="info" style="margin-top:10px"></div>
+    </div>
+  </div>
+  <div class="card" id="view"><div class="sub" data-i="empty"></div></div>
+</main>
+<script>
+const TXT = {
+  ru: { title:"Протокол встречи", tagline:"казахская, русская и смешанная речь · всё остаётся на этом компьютере", new:"Новая запись", minutesLang:"Язык протокола",
+        wantMin:"Составить протокол", go:"Обработать", recordings:"Записи", empty:"Выберите запись слева или загрузите новую.", uploading:"Загрузка…",
+        pick:"Сначала выберите файл.", transcript:"Расшифровка", minutes:"Протокол", summary:"Кратко", decision:"Решения", task:"Задачи", fact:"Важные факты",
+        none:"не найдено", owner:"ответственный", due:"срок", quote:"цитата", notAdopted:"Предложено, но не принято", because:"далее сказано", laterFailed:"Проверка на отклонённые предложения не завершена: часть решений могла быть отменена позже.", del:"Удалить", delq:"Удалить запись и результаты?", download:"Скачать",
+        ai:"Протокол создан языковой моделью по распознанной записи. Проверьте каждый пункт по цитате и времени.",
+        dropped:n=>`Отброшено пунктов без подтверждающей цитаты: ${n}`, noMin:"Протокол не составлен: ", partial:n=>`Часть записи не обработана (ошибка модели в ${n} фрагм.).`, delFail:"Не удалось удалить: ", noResult:"Файл результата отсутствует или повреждён.", stats:(d,s,x)=>`Длительность ${d} · речь ${s} · расшифровано в ${x} раз быстрее реального времени`,
+        st:{ waiting:"в очереди", "loading the recogniser":"загрузка модели", transcribing:"расшифровка", "writing minutes":"составление протокола", done:"готово", failed:"ошибка" } },
+  en: { title:"Meeting notes", tagline:"Kazakh, Russian and mixed speech · everything stays on this computer", new:"New recording", minutesLang:"Language of the minutes",
+        wantMin:"Write the minutes", go:"Process", recordings:"Recordings", empty:"Pick a recording on the left or upload a new one.", uploading:"Uploading…",
+        pick:"Choose a file first.", transcript:"Transcript", minutes:"Minutes", summary:"Summary", decision:"Decisions", task:"Tasks", fact:"Key facts",
+        none:"none found", owner:"owner", due:"due", quote:"quote", notAdopted:"Proposed but not adopted", because:"said later", laterFailed:"The check for refused proposals did not finish: some decisions may have been changed later.", del:"Delete", delq:"Delete this recording and its results?", download:"Download",
+        ai:"These minutes were written by a language model from a machine transcript. Check each item against its quote and time.",
+        dropped:n=>`Items dropped because their quote was not found in the transcript: ${n}`, noMin:"Minutes were not written: ", partial:n=>`Part of the recording was not processed (model error in ${n} section(s)).`, delFail:"Could not delete: ", noResult:"The result file is missing or damaged.", stats:(d,s,x)=>`Length ${d} · speech ${s} · transcribed ${x}x faster than real time`,
+        st:{ waiting:"waiting", "loading the recogniser":"loading the model", transcribing:"transcribing", "writing minutes":"writing minutes", done:"done", failed:"failed" } } };
+const BUSY = ["loading the recogniser", "transcribing", "writing minutes"];
+let ui = localStorage.getItem("ui") || "ru", current = null, timer = null, shown = null;
+const $ = id => document.getElementById(id), L = () => TXT[ui];
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const clock = t => { t = Math.floor(t); const h = Math.floor(t/3600), m = Math.floor(t%3600/60), s = t%60; return (h ? h + ":" : "") + String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0"); };
+
+function labels() {
+  document.documentElement.lang = ui;
+  document.querySelectorAll("[data-i]").forEach(e => e.textContent = L()[e.dataset.i]);
+  $("lang").textContent = ui === "ru" ? "English" : "Русский";
+}
+$("lang").onclick = () => { ui = ui === "ru" ? "en" : "ru"; localStorage.setItem("ui", ui); labels(); shown = null; refresh(); };
+
+async function refresh() {
+  let rows;
+  try { const r = await fetch("/api/jobs"); if (!r.ok) throw 0; rows = await r.json(); }
+  catch (e) { clearTimeout(timer); timer = setTimeout(refresh, 3000); return; }      // server restarting: keep the list, try again
+  const box = $("jobs"); box.replaceChildren();
+  rows.forEach(j => {
+    const d = el("div", "job" + (j.id === current ? " on" : ""));
+    d.append(el("div", "n", j.name), el("div", "s", L().st[j.status] || j.status));
+    d.onclick = () => { current = j.id; shown = null; refresh(); };
+    box.append(d);
+  });
+  const cur = rows.find(j => j.id === current);
+  if (current && !cur) { current = null; shown = null; $("view").replaceChildren(el("div", "sub", L().empty)); }
+  else if (cur && shown !== current + "done") show(current);
+  clearTimeout(timer);
+  if (rows.some(j => !["done", "failed"].includes(j.status))) timer = setTimeout(refresh, 1500);
+}
+
+async function show(id) {
+  let j;
+  try { const r = await fetch("/api/jobs/" + id + "?result=1"); if (!r.ok) return; j = await r.json(); } catch (e) { return; }
+  if (id !== current) return;                                         // another recording was picked meanwhile
+  const v = $("view");
+  if (j.status === "done" && !j.result) { j.status = "failed"; j.error = L().noResult; }
+  if (j.status !== "done") {
+    v.replaceChildren(el("h2", null, j.name), el("div", j.status === "failed" ? "err" : "sub", j.status === "failed" ? (L().st.failed + ": " + (j.error || "")) : (L().st[j.status] || j.status)));
+    if (j.status !== "failed") { const b = el("div", "bar"), i = el("i"); i.style.width = Math.round((j.progress || 0) * 100) + "%"; b.append(i); v.append(b); }
+    if (!BUSY.includes(j.status)) v.append(delButton(id));
+    return;
+  }
+  const res = j.result, head = el("div", "row");
+  head.append(el("h2", "grow", j.name), delButton(id));
+  const audio = el("audio"); audio.controls = true; audio.src = "/api/jobs/" + id + "/audio"; audio.preload = "metadata";
+  const stats = el("div", "stats", L().stats(clock(res.duration_s), clock(res.speech_s), res.speed_x));
+  const dl = el("div");
+  ["transcript.txt", "transcript.srt"].concat(res.minutes ? ["minutes.md"] : [], ["result.json"]).forEach(n => { const a = el("a", "dl", n); a.href = "/api/jobs/" + id + "/download/" + n; dl.append(a); });
+  const cols = el("div", "cols"), left = el("div"), right = el("div");
+  const seek = t => { audio.currentTime = t; audio.play(); };
+  const tbox = el("div", "scroll"), segEls = [];
+  res.segments.forEach(s => {
+    const row = el("div", "seg"), t = el("button", "t", clock(s.start)); t.onclick = () => seek(s.start);
+    row.append(t, el("div", null, s.text)); tbox.append(row); segEls.push([s, row]);
+  });
+  audio.ontimeupdate = () => segEls.forEach(([s, row]) => row.classList.toggle("on", audio.currentTime >= s.start && audio.currentTime < s.end));
+  left.append(el("h3", null, L().transcript), tbox);
+  right.append(el("h3", null, L().minutes));
+  if (res.minutes) {
+    const m = res.minutes, mb = el("div", "scroll");
+    mb.append(el("div", "note", L().ai));
+    if (m.summary) mb.append(el("div", "tag", L().summary), el("p", null, m.summary));
+    ["decision", "task", "fact"].forEach(k => {
+      mb.append(el("div", "tag", L()[k]));
+      const rows = m.items.filter(i => i.type === k);
+      if (!rows.length) mb.append(el("div", "q", L().none));
+      rows.forEach(i => {
+        const it = el("div", "item"), line = el("div"), t = el("button", "t", clock(i.time)); t.onclick = () => seek(i.time);
+        let extra = ""; if (i.owner) extra += " · " + L().owner + ": " + i.owner; if (i.deadline) extra += " · " + L().due + ": " + i.deadline;
+        line.append(t, document.createTextNode(" " + i.text + extra));
+        it.append(line, el("div", "q", L().quote + ": «" + i.quote + "»")); mb.append(it);
+      });
+    });
+    if ((m.not_adopted || []).length) {
+      mb.append(el("div", "tag", L().notAdopted));
+      m.not_adopted.forEach(i => {
+        const it = el("div", "item"), line = el("div"), t = el("button", "t", clock(i.time)); t.onclick = () => seek(i.time);
+        line.append(t, document.createTextNode(" " + i.text));
+        const why = el("div", "q"), t2 = el("button", "t", clock(i.refused_by.time)); t2.onclick = () => seek(i.refused_by.time);
+        why.append(document.createTextNode(L().because + " "), t2, document.createTextNode(" «" + i.refused_by.quote + "»"));
+        it.append(line, el("div", "q", L().quote + ": «" + i.quote + "»"), why); mb.append(it);
+      });
+    }
+    if (m.dropped_unsupported.length) mb.append(el("div", "q", L().dropped(m.dropped_unsupported.length)));
+    if (m.later_check_failed) mb.append(el("div", "note", L().laterFailed));
+    const bad = (m.failed_windows || []).filter(f => typeof f.window === "number").length; if (bad) mb.append(el("div", "note", L().partial(bad)));
+    right.append(mb);
+  } else right.append(el("div", j.minutes_error ? "note" : "q", j.minutes_error ? L().noMin + j.minutes_error : L().none));
+  cols.append(left, right);
+  v.replaceChildren(head, audio, stats, dl, cols);
+  shown = id + "done";                                                // only after the view is really on screen
+}
+
+function delButton(id) {
+  const b = el("button", "ghost", L().del);
+  b.onclick = async () => {
+    if (!confirm(L().delq)) return;
+    let msg = null;
+    try { const r = await fetch("/api/jobs/" + id, { method: "DELETE" }); if (!r.ok) msg = (await r.json().catch(() => ({}))).detail || String(r.status); } catch (e) { msg = String(e.message || e); }
+    if (msg) { alert(L().delFail + msg); return; }
+    current = null; shown = null; $("view").replaceChildren(el("div", "sub", L().empty)); refresh(); };
+  return b;
+}
+
+$("go").onclick = async () => {
+  const f = $("file").files[0];
+  if (!f) { $("upmsg").textContent = L().pick; return; }
+  const fd = new FormData(); fd.append("file", f); fd.append("language", $("mlang").value); fd.append("minutes", $("wantMin").checked);
+  $("go").disabled = true; $("upmsg").textContent = L().uploading;
+  try {
+    const r = await fetch("/api/jobs", { method: "POST", body: fd }), j = await r.json();
+    if (!r.ok) throw new Error(j.detail || r.status);
+    current = j.id; shown = null; $("upmsg").textContent = ""; $("file").value = "";
+  } catch (e) { $("upmsg").textContent = String(e.message || e); }
+  $("go").disabled = false; refresh();
+};
+fetch("/api/info").then(r => r.json()).then(i => $("info").textContent = i.recogniser + " · " + i.language_model).catch(() => {});
+labels(); refresh();
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# downloaded models, uploaded recordings and generated audio never go into the repository
+models/
+data/
+work/
+research/
+__pycache__/
+*.pyc
+.claude/
+eval/make_long.py

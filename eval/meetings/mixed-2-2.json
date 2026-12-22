@@ -1,0 +1,359 @@
+{
+ "id": "mixed-2-2",
+ "language": "mixed",
+ "setting": "Procurement committee discussing supplier offers for laptops (invented companies Жетісу Снаб, Арна Трейд, Нұр Техно)",
+ "checked": true,
+ "checker_problems": [
+  "All 12 anchors checked: each is copied exactly from one turn and occurs once. No anchor fixes needed.",
+  "All kinds, owners and deadlines match the script. No digits in the turns.",
+  "Added a decision: Нұр Техно is dropped from consideration because its price exceeds the budget ('Онда оны қарамаймыз, уақыт жоғалтпайық').",
+  "Added a fact: Жетісу Снаб laptops have too little memory and do not suit the organisation, which is the reason that supplier lost.",
+  "Added a fact: the supplier delivers the laptops itself, so no transport is needed from the buyer.",
+  "The signing day is ambiguous in the script: 'келесі дүйсенбіде' was rejected and replaced by 'бейсенбі' without saying which Thursday. The key keeps the words as spoken."
+ ],
+ "language_note": "Kazakh is natural, with a correct formal register (сіз forms, 'аға'). Small points: 'жадысы' is a colloquial double possessive (standard form is 'жады'); 'звондаймын' and 'тормозить етеді' are colloquial Russian-based forms; 'предложениелер' and 'предложениесі' are Russian nouns with Kazakh endings, normal in office speech. No clear spelling mistakes.",
+ "turns": [
+  {
+   "speaker": "Бауыржан",
+   "text": "Сәлеметсіздер ме, құрметті әріптестер. Отырыңыздар, бастайық."
+  },
+  {
+   "speaker": "Гүлмира",
+   "text": "Сәлеметсіз бе, Бауыржан аға. Бүгін күн суық екен, көлік әрең от алды."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Здравствуйте. Айнұр жолда, пять минут деді, пробкада тұр екен."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Жарайды, күтпейміз, өзі қосылады. Қанат, шай іштің бе, ұйқылы көрінесің?"
+  },
+  {
+   "speaker": "Қанат",
+   "text": "Ішпедім әлі, кеше кеш жаттым. Ничего, қазір оянамын. Кофе болса жақсы болар еді."
+  },
+  {
+   "speaker": "Айнұр",
+   "text": "Кешіріңіздер, кешігіп қалдым. Лифт опять істемей тұр, жаяу көтерілдім."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Ештеңе етпес. Сонымен, бүгін ноутбук сатып алу мәселесін қараймыз. Гүлмира, бюджет қанша?"
+  },
+  {
+   "speaker": "Гүлмира",
+   "text": "Осы сатып алуға он екі миллион теңге қаралған, одан аспауымыз керек."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Түсінікті. Серік, предложениелер қандай, айтып берші."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Бірнеше компания жіберді: Жетісу Снаб, Арна Трейд және Нұр Техно. Барлығының коммерческое предложениесі менде."
+  },
+  {
+   "speaker": "Гүлмира",
+   "text": "Нұр Техно бағасы бюджеттен асып тұр, сразу говорю."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Онда оны қарамаймыз, уақыт жоғалтпайық. Қалғандары ше?"
+  },
+  {
+   "speaker": "Серік",
+   "text": "Арна Трейд ұсынысында жалпы сомасы он бір миллион төрт жүз мың теңге деп жазылған."
+  },
+  {
+   "speaker": "Қанат",
+   "text": "А Жетісу Снаб сколько просит, олар арзан деп естідім?"
+  },
+  {
+   "speaker": "Серік",
+   "text": "Олар сәл арзанырақ, бірақ гарантиясы қысқа, сервис орталығы да жоқ."
+  },
+  {
+   "speaker": "Қанат",
+   "text": "Мен техникалық жағын қарадым. Жетісу Снаб ноутбуктерінің жадысы аз, бізге жарамайды."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Жады аз болса, бухгалтерлік программа тормозить етеді ғой."
+  },
+  {
+   "speaker": "Қанат",
+   "text": "Дәл солай, сосын бәрі маған шағымданады."
+  },
+  {
+   "speaker": "Айнұр",
+   "text": "А гарантия у Арна Трейд какая?"
+  },
+  {
+   "speaker": "Серік",
+   "text": "Арна Трейд отыз алты ай гарантия береді, сервисі де осы қалада."
+  },
+  {
+   "speaker": "Гүлмира",
+   "text": "Бюджетке де сыйып тұр, это главное. Артығымен қалады тіпті."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Онда дауысқа салайық. Кім Арна Трейд үшін?"
+  },
+  {
+   "speaker": "Қанат",
+   "text": "Мен за, техникасы нормальная."
+  },
+  {
+   "speaker": "Айнұр",
+   "text": "Я тоже за, документы у них в порядке."
+  },
+  {
+   "speaker": "Гүлмира",
+   "text": "Қолдаймын, мен де келісемін."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Единогласно. Сонымен шешім: ноутбуктерді Арна Трейд компаниясынан сатып аламыз."
+  },
+  {
+   "speaker": "Қанат",
+   "text": "Бірақ алдын ала тексеріп алған дұрыс, мало ли."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Дұрыс айтасың. Қанат, сен олардан бір ноутбукті үлгі ретінде алдырып тексеріп шықшы."
+  },
+  {
+   "speaker": "Қанат",
+   "text": "Жақсы, тексеремін, барлық программаларды қойып көремін."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Тағы бір мәселе бар. Олар предоплата сұрап отыр. Договорда елу пайыз предоплата болсын дейді."
+  },
+  {
+   "speaker": "Гүлмира",
+   "text": "Елу пайыз? Жоқ, бұл көп. Тауарды көрмей жартысын төлей алмаймыз."
+  },
+  {
+   "speaker": "Айнұр",
+   "text": "Согласна, это большой риск для нас. Олар жаңа поставщик қой, біз оларды танымаймыз."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Сонда біз қанша ұсынамыз?"
+  },
+  {
+   "speaker": "Гүлмира",
+   "text": "Отыз пайыз жетеді, қалғанын тауар келгенде төлейміз."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Думаю, согласятся, им тоже заказ нужен."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Хорошо, так и решаем: предоплата отыз пайыздан аспайды және қалғаны поставкадан кейін төленеді."
+  },
+  {
+   "speaker": "Айнұр",
+   "text": "Дұрыс, договорға солай жазамын."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Серік, сен осы шартты поставщикке ертең түске дейін хабарлап, жауабын алшы."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Жарайды, бүгін-ақ звондаймын, менеджерінің номері бар."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Енді договор туралы. Договорға келесі дүйсенбіде қол қойсақ деймін, созбайық."
+  },
+  {
+   "speaker": "Айнұр",
+   "text": "Дүйсенбіге үлгермеймін, Бауыржан аға. Шаблонды өзгерту керек, потом ещё согласование."
+  },
+  {
+   "speaker": "Гүлмира",
+   "text": "Қаржы бөлімі де қарап шығуы керек, это не быстро."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Хм, жарайды, асықпайық. Онда қашан реально?"
+  },
+  {
+   "speaker": "Айнұр",
+   "text": "Бейсенбі болса, спокойно үлгереміз."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Хорошо, онда договорға бейсенбі күні қол қоямыз. Айнұр, договор жобасын сейсенбіге дейін дайындап бересің бе?"
+  },
+  {
+   "speaker": "Айнұр",
+   "text": "Иә, дайындаймын, шаблон бар ғой, тек условияларды ауыстырамын."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Гүлмира, төлем заявкасын жиырма алтыншы желтоқсанға дейін қазынашылыққа өткізіңіз, жыл жабылмай тұрғанда."
+  },
+  {
+   "speaker": "Гүлмира",
+   "text": "Өткіземін, уже начала готовить документы."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Айтпақшы, жеткізуді олар өздері жасайды, бізден көлік керек емес."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Жақсы, бұл ыңғайлы. Тағы сұрақ бар ма?"
+  },
+  {
+   "speaker": "Қанат",
+   "text": "Менде жоқ, всё ясно."
+  },
+  {
+   "speaker": "Айнұр",
+   "text": "Нет, всё понятно, спасибо."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Онда бәріңізге рахмет, отырыс аяқталды."
+  },
+  {
+   "speaker": "Гүлмира",
+   "text": "Рахмет, сау болыңыздар."
+  },
+  {
+   "speaker": "Серік",
+   "text": "До свидания, жақсы күн тілеймін!"
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "Осы сатып алуға он екі миллион теңге қаралған",
+   "turn": 7,
+   "summary_en": "The budget for this purchase is twelve million tenge.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "Онда оны қарамаймыз, уақыт жоғалтпайық",
+   "turn": 11,
+   "summary_en": "Nur Techno's offer is excluded from consideration because its price exceeds the budget.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "жалпы сомасы он бір миллион төрт жүз мың теңге",
+   "turn": 12,
+   "summary_en": "Arna Trade's offer totals eleven million four hundred thousand tenge.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "Жетісу Снаб ноутбуктерінің жадысы аз, бізге жарамайды",
+   "turn": 15,
+   "summary_en": "Zhetisu Snab's laptops have too little memory and are not suitable (they are slightly cheaper but also have a short warranty and no service centre).",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "отыз алты ай гарантия береді",
+   "turn": 19,
+   "summary_en": "Arna Trade gives a thirty-six month warranty.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "ноутбуктерді Арна Трейд компаниясынан сатып аламыз",
+   "turn": 25,
+   "summary_en": "The committee unanimously decided to buy the laptops from Arna Trade.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "бір ноутбукті үлгі ретінде алдырып тексеріп шықшы",
+   "turn": 27,
+   "summary_en": "Kanat must get one sample laptop from the supplier and test it (no deadline given).",
+   "owner": "Қанат",
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Договорда елу пайыз предоплата болсын дейді",
+   "turn": 29,
+   "summary_en": "The supplier's request for a fifty percent prepayment was rejected as too risky and replaced by a maximum of thirty percent.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "предоплата отыз пайыздан аспайды және қалғаны поставкадан кейін төленеді",
+   "turn": 35,
+   "summary_en": "Prepayment will not exceed thirty percent, with the rest paid after delivery.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "осы шартты поставщикке ертең түске дейін хабарлап",
+   "turn": 37,
+   "summary_en": "Serik must inform the supplier of the prepayment condition and get their answer by tomorrow noon.",
+   "owner": "Серік",
+   "deadline_words": "ертең түске дейін"
+  },
+  {
+   "kind": "trap",
+   "anchor": "Договорға келесі дүйсенбіде қол қойсақ деймін",
+   "turn": 39,
+   "summary_en": "Bauyrzhan proposed signing the contract next Monday; this was rejected because the draft and approvals would not be ready, and Thursday was chosen instead.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "онда договорға бейсенбі күні қол қоямыз",
+   "turn": 44,
+   "summary_en": "The contract will be signed on Thursday.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "договор жобасын сейсенбіге дейін дайындап бересің бе",
+   "turn": 44,
+   "summary_en": "Ainur must prepare the draft contract by Tuesday.",
+   "owner": "Айнұр",
+   "deadline_words": "сейсенбіге дейін"
+  },
+  {
+   "kind": "task",
+   "anchor": "төлем заявкасын жиырма алтыншы желтоқсанға дейін қазынашылыққа өткізіңіз",
+   "turn": 46,
+   "summary_en": "Gulmira must submit the payment request to the treasury by the twenty-sixth of December.",
+   "owner": "Гүлмира",
+   "deadline_words": "жиырма алтыншы желтоқсанға дейін"
+  },
+  {
+   "kind": "fact",
+   "anchor": "жеткізуді олар өздері жасайды, бізден көлік керек емес",
+   "turn": 48,
+   "summary_en": "The supplier handles delivery itself; no transport is needed from the buyer.",
+   "owner": null,
+   "deadline_words": null
+  }
+ ]
+}

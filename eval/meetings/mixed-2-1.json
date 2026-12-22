@@ -1,0 +1,346 @@
+{
+ "id": "mixed-2-1",
+ "language": "mixed",
+ "setting": "Software project stand-up and planning meeting (online call, invented team)",
+ "checked": true,
+ "checker_problems": [
+  "All 12 anchors checked: each is copied exactly from one turn and occurs once. No anchor fixes needed.",
+  "All kinds, owners and deadlines match the script. No digits in the turns.",
+  "Added one item: the server upgrade was raised with a price but explicitly not decided ('оны бүгін шешпейміз, бюджетті көру керек'). A tool that records 'move to the new server' as a decision would be wrong, so the deferral is now in the key as a decision.",
+  "Zhanar accepts the regression-test deadline with a condition ('если сборка вовремя келсе'); the task is still valid, and the summary now mentions the condition.",
+  "Not added: Madina finished the orders API, the test server crashed overnight, and the next stand-up is tomorrow at the same time. These are status remarks, not planted items."
+ ],
+ "language_note": "Kazakh is natural for an IT team and correctly spelled. Colloquial points, not errors: 'верстать еттім' is a rough calque ('верстка жасадым' is more usual), 'апиін' is a slang spelling of API with a Kazakh ending, and 'сорри' is slang. No clear grammar mistakes.",
+ "turns": [
+  {
+   "speaker": "Асхат",
+   "text": "Всем привет! Мені естіп тұрсыңдар ма?"
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Сәлем, иә, жақсы естіліп тұр, видео да бар."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Привет. Менде интернет сәл тормозит, но слышно. Үйден қосылып отырмын бүгін."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Сәлеметсіздер ме. Жанар қосылды ма?"
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Осындамын, осындамын. Микрофон өшіп тұр екен, сорри. Бәріне қайырлы таң."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Қайырлы таң. Демалыс қалай өтті, кстати?"
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Жақсы, тауға шығып келдік, қар керемет."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Молодцы. Окей, бастайық. Мадина, кеше не істедің?"
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Кеше заказдар апиін бітірдім, тесттері де жазылды. Бүгін төлем модулін қараймын, наверное."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Жақсы, молодец. Тимур, сенде не?"
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Мен корзина бетін верстать еттім. Бірақ логин экранында баг бар, кнопка кейде жұмыс істемейді."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Тимур, ол багты өзің түзетіп қойшы, пользователи уже жалуются."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Жарайды, қараймын, там мелочь должна быть."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Баг дегеннен, мен кеше тестті толық өткіздім. Барлығы он жеті баг табылды, көбі мелочь."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Ого, многовато. Критичные есть среди них?"
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Бірнешеуі ғана критичный, қалғаны косметика. Тізімін чатқа тастадым."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Понял. Естеріңізге саламын, клиентке демо жиырма үшінші желтоқсанда болады."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Иә, уақыт аз қалды. Релиз туралы сөйлесейік. Мен релизді сәрсенбі күні шығарайық деп ұсынамын."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Сәрсенбі? Жоқ, мен үлгермеймін. Регресс тестке нормальное время керек. Тестовых сценариев много."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Мен де қарсымын. Асығыс шығарсақ, тағы баг шығады, потом ночью чинить."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Хм. Ладно, онда қашан шығарамыз?"
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Жұма ше? Жұмада спокойно шығарамыз ғой, асықпай."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Пятница меня устраивает, до демо всё равно успеваем. Главное — стабильно болсын."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Хорошо, договорились: релизді жұма күні таңертең шығарамыз."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Вот это другое дело, рахмет."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Жанар, сонда регресс тестті бейсенбі күні кешке дейін бітіресің бе?"
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Бітіремін, если сборка вовремя келсе. Автотесттер де көмектеседі."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Енді банкпен интеграция қалды. Төлем интеграциясын Тимур алсын деп ойлаймын, фронт жағы оған таныс қой."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Честно, мен банк апиін вообще білмеймін. Ұзақ отырып қаламын."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Давайте я возьму. Мен өткен жобада дәл осы банкпен жұмыс істегенмін."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "О, точно, ұмытып кетіппін. Онда төлем интеграциясын Мадина сейсенбі кешіне дейін жасайды."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Жақсы, үлгеремін, документация бар менде."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Рахмет, Мадина, құтқардың мені."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Пуш-хабарламалар ше? Клиент сұрап жатыр ғой."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Оған уақыт жоқ, реально. Әр платформаға бөлек жасау керек."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Сервер жағы да дайын емес әлі."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Түсіндім. Тогда пуш-хабарламаларды осы релизден алып келесі спринтке қалдырамыз."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Дұрыс, қалдырайық, маған да тест азаяды."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Согласен. Нұрлан, сен бүгін сағат алтыға дейін клиентке хат жазып демо уақытын растап алшы."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Жазамын, без проблем, қазір созвоннан кейін."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Айтпақшы, тест сервер түнде тағы құлап қалды. Жады жетпейді оған."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Жаңа тарифке көшу керек шығар. Қанша тұрады екен?"
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Мен қарадым. Жаңа сервер айына тоқсан мың теңге тұрады."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Қымбат емес сияқты. Бірақ оны бүгін шешпейміз, бюджетті көру керек."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Тағы бір нәрсе айтайын. Кейде код ревьюсіз кетіп жатыр, сосын мен баг ұстаймын."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Ну, бывает, асығамыз ғой кейде. Срок қысып тұрғанда."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Жоқ, бұл дұрыс емес. Давайте так: бұдан былай әр задачаны кемінде екі адам ревью жасайды."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Қолдаймын, давно надо было."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Ладно, келісемін, хотя время көбірек кетеді."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Ура, рахмет сіздерге."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Блокеры есть у кого-нибудь?"
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Менде жоқ."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Менде де жоқ, всё нормально."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Менде де жоқ, сборканы күтемін."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Онда бәріне рахмет, жұмысқа кірісейік. Ертең осы уақытта кездесеміз."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Всем пока, хорошего дня!"
+  }
+ ],
+ "key": [
+  {
+   "kind": "task",
+   "anchor": "ол багты өзің түзетіп қойшы",
+   "turn": 11,
+   "summary_en": "Timur must fix the login screen button bug himself (no deadline given).",
+   "owner": "Тимур",
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "Барлығы он жеті баг табылды",
+   "turn": 13,
+   "summary_en": "Testing found seventeen bugs in total.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "клиентке демо жиырма үшінші желтоқсанда болады",
+   "turn": 16,
+   "summary_en": "The client demo is on the twenty-third of December.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Мен релизді сәрсенбі күні шығарайық деп ұсынамын",
+   "turn": 17,
+   "summary_en": "Askhat proposed releasing on Wednesday; the team rejected it as too rushed and settled on Friday morning.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "релизді жұма күні таңертең шығарамыз",
+   "turn": 23,
+   "summary_en": "The release goes out on Friday morning.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "регресс тестті бейсенбі күні кешке дейін бітіресің бе",
+   "turn": 25,
+   "summary_en": "Zhanar must finish regression testing by Thursday evening (she agreed, provided the build arrives on time).",
+   "owner": "Жанар",
+   "deadline_words": "бейсенбі күні кешке дейін"
+  },
+  {
+   "kind": "trap",
+   "anchor": "Төлем интеграциясын Тимур алсын деп ойлаймын",
+   "turn": 27,
+   "summary_en": "Askhat proposed that Timur take the payment integration; this was rejected because Timur does not know the bank API, and Madina took it instead.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "төлем интеграциясын Мадина сейсенбі кешіне дейін жасайды",
+   "turn": 30,
+   "summary_en": "Madina must complete the bank payment integration by Tuesday evening.",
+   "owner": "Мадина",
+   "deadline_words": "сейсенбі кешіне дейін"
+  },
+  {
+   "kind": "decision",
+   "anchor": "пуш-хабарламаларды осы релизден алып келесі спринтке қалдырамыз",
+   "turn": 36,
+   "summary_en": "Push notifications are removed from this release and postponed to the next sprint.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "бүгін сағат алтыға дейін клиентке хат жазып",
+   "turn": 38,
+   "summary_en": "Nurlan must email the client and confirm the demo time by six o'clock today.",
+   "owner": "Нұрлан",
+   "deadline_words": "бүгін сағат алтыға дейін"
+  },
+  {
+   "kind": "fact",
+   "anchor": "Жаңа сервер айына тоқсан мың теңге тұрады",
+   "turn": 42,
+   "summary_en": "The new server costs ninety thousand tenge per month.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "оны бүгін шешпейміз, бюджетті көру керек",
+   "turn": 43,
+   "summary_en": "Moving the test server to a new plan was not decided at this meeting; it is deferred until the budget is checked.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "бұдан былай әр задачаны кемінде екі адам ревью жасайды",
+   "turn": 46,
+   "summary_en": "From now on every task must be code-reviewed by at least two people.",
+   "owner": null,
+   "deadline_words": null
+  }
+ ]
+}

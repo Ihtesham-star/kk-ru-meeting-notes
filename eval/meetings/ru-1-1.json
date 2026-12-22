@@ -1,0 +1,329 @@
+{
+ "id": "ru-1-1",
+ "language": "ru",
+ "setting": "a school teachers planning meeting before exams",
+ "checked": true,
+ "checker_problems": [
+  "All 12 key anchors are verbatim from a single turn and occur once; kinds, owners and deadlines match the script.",
+  "No digits in the turns.",
+  "Missing from key: the fact that retakes are in June (Gulnara corrects Timur's belief that the exam is in June). Added.",
+  "Note, no change needed: the mock exam is on Thursday after the fourth lesson and consultations also fall on Thursdays after lessons; a summariser might flag the overlap, but the script does not treat it as a conflict."
+ ],
+ "language_note": "Russian only; Kazakh check not applicable. Russian is natural.",
+ "turns": [
+  {
+   "speaker": "Гульнара",
+   "text": "Коллеги, добрый день. Проходите, садитесь, сейчас начнём."
+  },
+  {
+   "speaker": "Ольга",
+   "text": "Здравствуйте. Ой, а чай будет? Я после уроков еле живая."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Чайник вон там, наливайте. Бахыт, вы дверь прикройте, пожалуйста."
+  },
+  {
+   "speaker": "Бахыт",
+   "text": "Да, сейчас. Шумно в коридоре, продлёнка гуляет."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Так. Собрались мы по экзаменам, времени осталось мало. Напомню, экзамен по математике у нас двадцать восьмого мая."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Уже так скоро? Мне почему-то казалось, что в июне."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Нет, Тимур, в мае. В июне уже пересдачи."
+  },
+  {
+   "speaker": "Асель",
+   "text": "А сколько детей сдаёт в этом году?"
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "В девятых классах сдают семьдесят два ученика, я вчера списки сверяла."
+  },
+  {
+   "speaker": "Ольга",
+   "text": "Много. В прошлом году, по-моему, меньше было."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Да, меньше. Поэтому предлагаю провести пробный экзамен, чтобы дети почувствовали, как это бывает."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Я за. А когда?"
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Давайте проведём пробный экзамен в эту субботу, уроков нет, кабинеты свободны."
+  },
+  {
+   "speaker": "Ольга",
+   "text": "В субботу не получится, у половины девятиклассников городская олимпиада."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "А, точно, олимпиада. Я совсем забыл, извините."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Тогда, может, в четверг? У них потом всё равно классный час, ничего не потеряют."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Четверг подходит. Все согласны?"
+  },
+  {
+   "speaker": "Бахыт",
+   "text": "Согласен."
+  },
+  {
+   "speaker": "Ольга",
+   "text": "Да, четверг хорошо."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Решили: пробный экзамен пишем в четверг после четвёртого урока."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Варианты я могу составить, у меня есть прошлогодние задания."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Отлично. Асель, составьте варианты пробного экзамена до понедельника, хорошо?"
+  },
+  {
+   "speaker": "Асель",
+   "text": "Хорошо, успею."
+  },
+  {
+   "speaker": "Ольга",
+   "text": "А печатать на чём? У нас в учительской картридж кончился."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Директор на распечатку выделил сорок тысяч тенге, так что бумага и картридж будут."
+  },
+  {
+   "speaker": "Ольга",
+   "text": "О, ну тогда другое дело. Давайте я распечатаю."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Ольга, тогда распечатайте бланки и задания к среде, чтобы потом не бегать."
+  },
+  {
+   "speaker": "Ольга",
+   "text": "К среде сделаю."
+  },
+  {
+   "speaker": "Бахыт",
+   "text": "А кабинеты? Парты же надо расставить, чтобы сидели по одному."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Верно. Тимур, вы подготовьте кабинеты на третьем этаже и расставьте парты."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Сделаю, без проблем."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Теперь дежурство. Кто-то должен стоять в коридоре, пока дети пишут."
+  },
+  {
+   "speaker": "Ольга",
+   "text": "Я думаю, пусть дежурным в коридоре будет Тимур, он у нас самый строгий."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Ольга, я бы с радостью, но я в этот день с обеда везу команду на соревнования."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Ах да, волейбол. Тогда кто?"
+  },
+  {
+   "speaker": "Бахыт",
+   "text": "Давайте я подежурю, у меня как раз окно в расписании."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Хорошо, договорились: в коридоре на пробном экзамене дежурит Бахыт."
+  },
+  {
+   "speaker": "Ольга",
+   "text": "Ну, Бахыт тоже строгий, пойдёт."
+  },
+  {
+   "speaker": "Бахыт",
+   "text": "Спасибо на добром слове."
+  },
+  {
+   "speaker": "Асель",
+   "text": "А родители знают? Надо предупредить, а то дети скажут, что ничего не слышали."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Бахыт, вы же классный руководитель, напишите в родительский чат сегодня вечером."
+  },
+  {
+   "speaker": "Бахыт",
+   "text": "Напишу, конечно."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Ещё вопрос по консультациям. Дети просят, а расписания до сих пор нет."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Мне удобно во вторник, в остальные дни у меня вторая смена."
+  },
+  {
+   "speaker": "Ольга",
+   "text": "А мне в четверг, в другие дни у меня кружок."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Тогда так и запишем: консультации ставим по вторникам и четвергам после уроков."
+  },
+  {
+   "speaker": "Асель",
+   "text": "Хорошо."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Нормально, детям так и скажу."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Вроде всё. Ничего не забыли?"
+  },
+  {
+   "speaker": "Ольга",
+   "text": "Чай забыли допить."
+  },
+  {
+   "speaker": "Гульнара",
+   "text": "Это успеем. Всем спасибо, коллеги, до завтра."
+  },
+  {
+   "speaker": "Бахыт",
+   "text": "До свидания."
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "экзамен по математике у нас двадцать восьмого мая",
+   "turn": 4,
+   "summary_en": "The mathematics exam is on the twenty-eighth of May.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "В июне уже пересдачи",
+   "turn": 6,
+   "summary_en": "Retakes take place in June (the exam itself is in May, not June as Timur thought).",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "В девятых классах сдают семьдесят два ученика",
+   "turn": 8,
+   "summary_en": "Seventy-two ninth-grade students are taking the exam.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Давайте проведём пробный экзамен в эту субботу",
+   "turn": 12,
+   "summary_en": "Timur proposed holding the mock exam this Saturday; rejected because half the ninth-graders have a city olympiad, replaced by Thursday.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "пробный экзамен пишем в четверг после четвёртого урока",
+   "turn": 19,
+   "summary_en": "The mock exam will be held on Thursday after the fourth lesson.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "составьте варианты пробного экзамена до понедельника",
+   "turn": 21,
+   "summary_en": "Asel is to write the mock exam variants by Monday.",
+   "owner": "Асель",
+   "deadline_words": "до понедельника"
+  },
+  {
+   "kind": "fact",
+   "anchor": "на распечатку выделил сорок тысяч тенге",
+   "turn": 24,
+   "summary_en": "The director allocated forty thousand tenge for printing.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "распечатайте бланки и задания к среде",
+   "turn": 26,
+   "summary_en": "Olga is to print the answer forms and tasks by Wednesday.",
+   "owner": "Ольга",
+   "deadline_words": "к среде"
+  },
+  {
+   "kind": "task",
+   "anchor": "подготовьте кабинеты на третьем этаже и расставьте парты",
+   "turn": 29,
+   "summary_en": "Timur is to prepare the classrooms on the third floor and arrange the desks (no deadline given).",
+   "owner": "Тимур",
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "пусть дежурным в коридоре будет Тимур",
+   "turn": 32,
+   "summary_en": "Olga proposed Timur as corridor supervisor; rejected because he is taking a team to a competition that day, replaced by Bakhyt.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "в коридоре на пробном экзамене дежурит Бахыт",
+   "turn": 36,
+   "summary_en": "Bakhyt will be the corridor supervisor during the mock exam.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "напишите в родительский чат сегодня вечером",
+   "turn": 40,
+   "summary_en": "Bakhyt is to inform parents via the parents' chat this evening.",
+   "owner": "Бахыт",
+   "deadline_words": "сегодня вечером"
+  },
+  {
+   "kind": "decision",
+   "anchor": "консультации ставим по вторникам и четвергам после уроков",
+   "turn": 45,
+   "summary_en": "Exam consultations will be held on Tuesdays and Thursdays after lessons.",
+   "owner": null,
+   "deadline_words": null
+  }
+ ]
+}

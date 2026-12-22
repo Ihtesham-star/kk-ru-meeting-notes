@@ -1,0 +1,346 @@
+{
+ "id": "kk-1-1",
+ "language": "kk",
+ "setting": "a school teachers planning meeting before exams",
+ "checked": true,
+ "checker_problems": [
+  "All 12 anchors are exact, single-occurrence copies from one turn; no digits in the turns.",
+  "Missing trap added: Serik suggests the sports hall and withdraws it himself (no desks); the assembly hall is chosen instead.",
+  "Missing trap added: Madina proposes only reducing homework; it is replaced by the stricter decision of no homework at all in the week before exams.",
+  "Missing task added: Madina commits to write a notice to the (parents') chat today.",
+  "Tasks for Zhanar and Serik are phrased as questions ('бересің бе', 'аласың ба') but both are accepted in the next turn, so they are valid tasks."
+ ],
+ "language_note": "Kazakh is natural and correctly spelled. No clear grammar mistakes. Notes: 'акт залы' is a Russian calque (актовый зал) that is common in school speech; the standard term is 'мәжіліс залы'. 'консультация', 'курс', 'чат' are normal loanwords.",
+ "turns": [
+  {
+   "speaker": "Гүлнар",
+   "text": "Қайырлы күн, әріптестер! Отырыңыздар, көп уақыттарыңызды алмаймын."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Сәлеметсіз бе, Гүлнар апай. Алдымен шай ішіп алсақ болмай ма?"
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Шайды жиналыстан кейін ішеміз, Бақыт, шыдай тұр."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Мадина қайда, келе ме өзі?"
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Осындамын, дәптер тексеріп отыр едім, кешіріңіздер."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Жақсы, бәрі бар екен. Емтиханға аз уақыт қалды, соны жоспарлап алайық."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Биыл қанша бала тапсырады өзі?"
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Тоғызыншы сыныптарда барлығы сексен алты оқушы емтихан тапсырады."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Ой, былтырғыдан көп екен ғой."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Иә. Сондықтан алдымен сынақ емтиханын өткізіп алу керек."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Қай жерде өткіземіз? Кабинеттерге сыймайды ғой бәрі."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Спорт залы ше? Жоқ, онда парта жоқ екен..."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Акт залына парта қойсақ, бәрі сыяды деп ойлаймын."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Дұрыс, солай шешейік: сынақ емтиханын акт залында өткіземіз."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Күні ше? Менің ұсынысым, сынақты он екінші мамырда өткізейік."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Он екісінде болмайды, сол күні балалар қалалық олимпиадаға барады."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Ә, рас, ұмытып кетіппін."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Онда екі күннен кейін, он төртінде ше?"
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Он төрті маған ыңғайлы, сол күні сабағым аз."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Келістік, сынақ емтиханы он төртінші мамырда болады."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Жарайды, жазып алдым."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Жанар, математикадан сынақ тапсырмаларын оныншы мамырға дейін дайындап бересің бе?"
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Иә, дайындаймын, өткен жылғы нұсқалар да бар менде."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Тамаша. Айтпақшы, нақты емтихан кестесі де келді."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Бірінші емтихан қашан екен?"
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Бірінші мемлекеттік емтихан жиырма тоғызыншы мамырда басталады."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Уақыт тығыз екен, ә."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Иә. Енді ата-аналарды жинау керек. Оны кім өткізеді?"
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Ата-аналар жиналысын Серік өткізсін, ол сынып жетекшісі ғой."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Мен келесі аптада курста боламын ғой, қолым тимейді."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Ә, иә, курсың бар екен. Онда басқа біреу керек."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Мен өткізе аламын, ата-аналарды жақсы танимын."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Рақмет. Онда Мадина, ата-аналар жиналысын келесі бейсенбіде сен өткізесің."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Жақсы, бүгін чатқа хабарлама жазамын."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Нұсқаларды басып шығаруға қағаз жетпей жатыр, айта кетейін."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Директор айтты, қағаз алуға мектеп қырық мың теңге бөлді."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Е, онда жетеді."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Серік, сынақ нұсқаларын көбейтіп басып шығаруды сен мойныңа аласың ба?"
+  },
+  {
+   "speaker": "Серік",
+   "text": "Аламын, қиын емес."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Жақсы. Консультациялар кестесі де керек."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Иә, балалар күнде сұрап жүр."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Бақыт, консультация кестесін ертең түске дейін жасап, мұғалімдер бөлмесіне іліп қойшы."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Жарайды, ертең түске дейін дайын болады."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Тағы бір ұсыныс бар. Балалар шаршап жүр, үй тапсырмасын азайтсақ қайтеді?"
+  },
+  {
+   "speaker": "Серік",
+   "text": "Азайту емес, емтихан алдында мүлдем бермеу керек шығар."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Мен келісемін, бәрібір орындамайды."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Жарайды, келістік: емтихан алдындағы аптада үй тапсырмасы берілмейді."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Балалар қуанады ғой."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Қуансын, тек дайындалсын. Сұрақ бар ма тағы?"
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Жоқ, бәрі түсінікті."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Онда рақмет, шайға барайық."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "О, көптен күткенім осы еді!"
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "барлығы сексен алты оқушы емтихан тапсырады",
+   "turn": 7,
+   "summary_en": "Eighty-six ninth-grade students will sit the exams.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Спорт залы ше?",
+   "turn": 11,
+   "summary_en": "Serik suggested the sports hall for the mock exam but withdrew it at once because there are no desks there; the assembly hall was chosen.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "сынақ емтиханын акт залында өткіземіз",
+   "turn": 13,
+   "summary_en": "The mock exam will be held in the assembly hall.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Менің ұсынысым, сынақты он екінші мамырда өткізейік",
+   "turn": 14,
+   "summary_en": "Bakyt proposed holding the mock exam on the twelfth of May; rejected because of the city olympiad and replaced by the fourteenth of May.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "сынақ емтиханы он төртінші мамырда болады",
+   "turn": 19,
+   "summary_en": "The mock exam will take place on the fourteenth of May.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "математикадан сынақ тапсырмаларын оныншы мамырға дейін дайындап бересің бе",
+   "turn": 21,
+   "summary_en": "Zhanar prepares the maths mock exam tasks by the tenth of May.",
+   "owner": "Жанар",
+   "deadline_words": "оныншы мамырға дейін"
+  },
+  {
+   "kind": "fact",
+   "anchor": "Бірінші мемлекеттік емтихан жиырма тоғызыншы мамырда басталады",
+   "turn": 25,
+   "summary_en": "The first state exam starts on the twenty-ninth of May.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Ата-аналар жиналысын Серік өткізсін, ол сынып жетекшісі ғой",
+   "turn": 28,
+   "summary_en": "Bakyt proposed that Serik run the parents' meeting; rejected because Serik will be away on a course, and Madina does it instead.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "ата-аналар жиналысын келесі бейсенбіде сен өткізесің",
+   "turn": 32,
+   "summary_en": "Madina holds the parents' meeting next Thursday.",
+   "owner": "Мадина",
+   "deadline_words": "келесі бейсенбіде"
+  },
+  {
+   "kind": "task",
+   "anchor": "бүгін чатқа хабарлама жазамын",
+   "turn": 33,
+   "summary_en": "Madina posts a notice about the parents' meeting in the chat today.",
+   "owner": "Мадина",
+   "deadline_words": "бүгін"
+  },
+  {
+   "kind": "fact",
+   "anchor": "қағаз алуға мектеп қырық мың теңге бөлді",
+   "turn": 35,
+   "summary_en": "The school allocated forty thousand tenge for buying paper.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "сынақ нұсқаларын көбейтіп басып шығаруды сен мойныңа аласың ба",
+   "turn": 37,
+   "summary_en": "Serik prints and copies the mock exam variants (no deadline given).",
+   "owner": "Серік",
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "консультация кестесін ертең түске дейін жасап, мұғалімдер бөлмесіне іліп қойшы",
+   "turn": 41,
+   "summary_en": "Bakyt makes the consultation schedule and posts it in the staff room by tomorrow noon.",
+   "owner": "Бақыт",
+   "deadline_words": "ертең түске дейін"
+  },
+  {
+   "kind": "trap",
+   "anchor": "үй тапсырмасын азайтсақ қайтеді",
+   "turn": 43,
+   "summary_en": "Madina proposed only reducing homework; replaced by the stricter decision to give no homework at all in the week before exams.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "емтихан алдындағы аптада үй тапсырмасы берілмейді",
+   "turn": 46,
+   "summary_en": "No homework will be given in the week before the exams.",
+   "owner": null,
+   "deadline_words": null
+  }
+ ]
+}

@@ -1,0 +1,333 @@
+{
+ "id": "ru-1-0",
+ "language": "ru",
+ "setting": "a weekly sales team meeting at a trading company",
+ "checked": true,
+ "checker_problems": [
+  "All 12 key anchors are verbatim from a single turn and occur once; kinds, owners and deadlines match the script.",
+  "No digits in the turns.",
+  "Missing from key: Aigul's closing decision on Zhuldyz Trade (return to the question at the next meeting, no further concessions). Added.",
+  "Minor, not added: Svetlana's 'Без баннеров обойдёмся, сделаем рассылку по базе' (mailing instead of banners) is an accepted sub-decision, already implied by her mailing task. The decision to hold a clearance sale at all is covered by the start-date decision."
+ ],
+ "language_note": "Russian only; Kazakh check not applicable. Russian is natural.",
+ "turns": [
+  {
+   "speaker": "Айгуль",
+   "text": "Всем доброе утро! Все собрались? Что-то я Ерлана не вижу."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Тут я, тут, кофе себе наливал. Здравствуйте всем."
+  },
+  {
+   "speaker": "Светлана",
+   "text": "Доброе утро. Ну и мороз сегодня, у меня машина еле завелась."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Да уж, зима настоящая. Ладно, давайте начинать, времени мало. Данияр, как прошла неделя?"
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Неделя нормальная. Отгрузили на четырнадцать миллионов тенге за неделю, это чуть больше, чем в прошлую."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Неплохо. А по плану месяца как идём?"
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Ну... отстаём немного, если честно. План месяца у нас шестьдесят миллионов, так что надо поднажать."
+  },
+  {
+   "speaker": "Марат",
+   "text": "Это из-за «Жулдыз Трейд», они свой большой заказ заморозили."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "А почему заморозили? Что им не нравится?"
+  },
+  {
+   "speaker": "Марат",
+   "text": "Просят скидку, говорят, у конкурентов дешевле. Я думал дать им десять процентов скидки и закрыть вопрос."
+  },
+  {
+   "speaker": "Светлана",
+   "text": "Десять — это много, Марат. У нас маржа на этой позиции и так тонкая."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Согласна, десять мы не потянем. Давайте пять, но только если заплатят всё вперёд."
+  },
+  {
+   "speaker": "Марат",
+   "text": "Хм. Ну, пять и деньги вперёд... думаю, согласятся, им товар нужен срочно."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Значит, решили: клиенту «Жулдыз Трейд» даём пять процентов при полной предоплате."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Нормально, я поддерживаю."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Марат, тогда отправь им новое коммерческое предложение до среды."
+  },
+  {
+   "speaker": "Марат",
+   "text": "Хорошо, сделаю."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Идём дальше. Ерлан, что у нас со складом?"
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Склад, честно говоря, забит. Осталось восемьсот коробок плитки старой коллекции, никто её не берёт."
+  },
+  {
+   "speaker": "Светлана",
+   "text": "Ой, эта плитка... мы её ещё с лета возим туда-сюда."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Вот-вот. Место занимает, а новую партию ставить некуда."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Может, акцию устроить? Распродажу какую-нибудь, со скидкой."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Можно, идея хорошая. Когда начнём?"
+  },
+  {
+   "speaker": "Светлана",
+   "text": "Я бы запустила с первого февраля, как раз успеем баннеры напечатать."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Поздно, Светлана. Новая партия приходит раньше, мне место нужно уже сейчас."
+  },
+  {
+   "speaker": "Светлана",
+   "text": "А, ну да, я про партию совсем забыла. Тогда надо раньше."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Давайте так: распродажу старой коллекции начинаем с двадцатого января."
+  },
+  {
+   "speaker": "Светлана",
+   "text": "Хорошо, с двадцатого. Без баннеров обойдёмся, сделаем рассылку по базе."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Светлана, подготовь текст рассылки для клиентов к пятнице."
+  },
+  {
+   "speaker": "Светлана",
+   "text": "Сделаю, к пятнице будет готово."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "А цены на распродажу кто посчитает? Я в этом не силён."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Данияр, посчитай, пожалуйста, цены на остатки вместе с бухгалтерией."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Ладно, посчитаю."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Так. И ещё один вопрос — строительная выставка в Астане. Едем или нет?"
+  },
+  {
+   "speaker": "Марат",
+   "text": "Я за. В прошлом году мы оттуда хороших клиентов привезли."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Дорого только выходит. Стенд, дорога, гостиница..."
+  },
+  {
+   "speaker": "Светлана",
+   "text": "Зато нас там видят, это тоже реклама. Я тоже за."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Ну, если стенд брать небольшой, то можно, наверное."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Хорошо. Тогда решено: участвуем в выставке с маленьким стендом."
+  },
+  {
+   "speaker": "Марат",
+   "text": "Отлично, я рад."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "А заявку кто подаст?"
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Давайте я, у меня контакты организаторов с прошлого раза остались."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Хорошо, Ерлан подаёт заявку на выставку до двадцать пятого января."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Понял, записал себе."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "А по «Жулдыз Трейд» — что делаем, если они и на наши условия не согласятся?"
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Тогда вернёмся к вопросу на следующей планёрке, но больше уступать не будем."
+  },
+  {
+   "speaker": "Марат",
+   "text": "Согласятся, я их давно знаю."
+  },
+  {
+   "speaker": "Светлана",
+   "text": "Дай бог, Марат, дай бог."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Вопросы ещё есть у кого-нибудь?"
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "У меня нет."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Нет, всё ясно."
+  },
+  {
+   "speaker": "Айгуль",
+   "text": "Тогда всем спасибо, хорошей недели. Работаем!"
+  },
+  {
+   "speaker": "Светлана",
+   "text": "Спасибо, до свидания."
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "Отгрузили на четырнадцать миллионов тенге за неделю",
+   "turn": 4,
+   "summary_en": "Shipments for the past week totalled fourteen million tenge.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "План месяца у нас шестьдесят миллионов",
+   "turn": 6,
+   "summary_en": "The monthly sales plan is sixty million tenge.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "дать им десять процентов скидки и закрыть вопрос",
+   "turn": 9,
+   "summary_en": "Marat proposed giving Zhuldyz Trade a ten percent discount; this was rejected as too much and replaced by five percent with full prepayment.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "даём пять процентов при полной предоплате",
+   "turn": 13,
+   "summary_en": "Zhuldyz Trade gets a five percent discount on condition of full prepayment.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "отправь им новое коммерческое предложение до среды",
+   "turn": 15,
+   "summary_en": "Marat is to send Zhuldyz Trade a new commercial offer by Wednesday.",
+   "owner": "Марат",
+   "deadline_words": "до среды"
+  },
+  {
+   "kind": "fact",
+   "anchor": "Осталось восемьсот коробок плитки старой коллекции",
+   "turn": 18,
+   "summary_en": "Eight hundred boxes of old-collection tile remain in the warehouse.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Я бы запустила с первого февраля",
+   "turn": 23,
+   "summary_en": "Svetlana proposed starting the clearance sale on the first of February; rejected as too late because the new batch arrives earlier, replaced by the twentieth of January.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "распродажу старой коллекции начинаем с двадцатого января",
+   "turn": 26,
+   "summary_en": "The clearance sale of the old collection starts on the twentieth of January.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "подготовь текст рассылки для клиентов к пятнице",
+   "turn": 28,
+   "summary_en": "Svetlana is to prepare the text of the customer mailing by Friday.",
+   "owner": "Светлана",
+   "deadline_words": "к пятнице"
+  },
+  {
+   "kind": "task",
+   "anchor": "цены на остатки вместе с бухгалтерией",
+   "turn": 31,
+   "summary_en": "Daniyar is to calculate the sale prices for the leftover stock together with accounting (no deadline given).",
+   "owner": "Данияр",
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "участвуем в выставке с маленьким стендом",
+   "turn": 38,
+   "summary_en": "The company will take part in the Astana exhibition with a small stand.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "Ерлан подаёт заявку на выставку до двадцать пятого января",
+   "turn": 42,
+   "summary_en": "Yerlan is to submit the exhibition application by the twenty-fifth of January.",
+   "owner": "Ерлан",
+   "deadline_words": "до двадцать пятого января"
+  },
+  {
+   "kind": "decision",
+   "anchor": "вернёмся к вопросу на следующей планёрке, но больше уступать не будем",
+   "turn": 45,
+   "summary_en": "If Zhuldyz Trade refuses the terms, the question is revisited at the next weekly meeting, with no further concessions.",
+   "owner": null,
+   "deadline_words": null
+  }
+ ]
+}

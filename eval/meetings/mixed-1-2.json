@@ -1,0 +1,337 @@
+{
+ "id": "mixed-1-2",
+ "language": "mixed",
+ "setting": "a phone call between a logistics manager and a client about a delayed delivery",
+ "checked": true,
+ "checker_problems": [
+  "All 12 anchors are exact and occur once; all kinds, owners and deadlines match the script. No digits in the turns.",
+  "The loaders task is phrased as a question ('дайындап қоя аласыз ба'), but Dinara accepts in the next turn, so it is a valid task with no deadline.",
+  "Missing from the key: the cause of the delay (truck held at the border by customs) and the follow-up task that the logistics company corrects the invoice once the signed agreement is returned; both added.",
+  "Not added, minor: the cargo is complete with the seal intact; the truck left the border yesterday; the client's production is stopped; Arman will also send the vehicle details."
+ ],
+ "language_note": "Kazakh is mostly natural. Clear mistakes: (1) 'Естеріңізге салайын' is plural, but he speaks to one person; should be 'Есіңізге салайын'. (2) 'жүк ... келу керек еді' and 'ұн келу керек қой' lack the possessive ending; standard is 'келуі керек'. (3) 'кешіккен үшін айыппұл' should be 'кешіккені үшін'. All three are common in speech, so the script still sounds realistic. No spelling mistakes found.",
+ "turns": [
+  {
+   "speaker": "Арман",
+   "text": "Алло, сәлеметсіз бе, Динара ханым? Бұл Арман ғой, логистика компаниясынан."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Сәлеметсіз бе, Арман. Иә, тыңдап тұрмын. Звонка вашего ждала, честно говоря."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Түсінемін. Қалыңыз қалай, жұмыс жүріп жатыр ма?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Жақсы, рахмет, бірақ жүк келмей жатыр, сол мазалайды."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Иә, сол туралы звоню. Кешірім сұраймын, задержка болды."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Не болды өзі? Договор бойынша жүк он екінші желтоқсанда келу керек еді."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Дұрыс айтасыз. Короче, машина шекарада тұрып қалды, таможня құжаттарды ұзақ тексерді."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Ой-бой. Ал қазір қайда жүр?"
+  },
+  {
+   "speaker": "Арман",
+   "text": "Кеше шекарадан шықты, қазір жолда, жүргізуші таңертең хабарласты."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Жүк толық па? Бізге барлығы жиырма екі тонна ұн келу керек қой."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Иә, толық, пломба орнында, ештеңе ашылмаған, не переживайте."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Жарайды. Сонда нақты қашан жеткізесіздер?"
+  },
+  {
+   "speaker": "Арман",
+   "text": "Меніңше, жүк сізге сәрсенбі күні жетеді деп ойлаймын."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Сәрсенбі? Точно ма? Мен адамдарға айтуым керек."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Э-э, күте тұрыңыз, картаны қарайын... Жоқ, извините, үлгермейді, жол тайғақ, боран болып тұр."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Сонда қашан? Маған нақты күн керек, Арман."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Реально бейсенбіде болады, таңертең."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Бейсенбі... ладно, бірақ одан кеш болмасын, бізде өндіріс тоқтап тұр."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Жоқ, уәде беремін. Сонымен, жүкті бейсенбі күні таңертең сіздің складқа жеткіземіз."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Жақсы, келістік. Бірақ бізде шығын болды ғой. Компенсация туралы не айтасыз?"
+  },
+  {
+   "speaker": "Арман",
+   "text": "Иә, оны да ойладық. Жеткізу бағасынан бес пайыз жеңілдік жасай аламыз."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Нет, это несерьёзно. Договорда кешіккен үшін айыппұл жазылған, оны білесіз."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Білемін, білемін... Сіз қанша деп ойлайсыз?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Бізге он пайыздан кем болмайды, әйтпесе претензия жазамыз."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Хм... Директор маған соған дейін рұқсат берген. Жарайды, келісемін."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Яғни дәл солай жазамыз, дұрыс па?"
+  },
+  {
+   "speaker": "Арман",
+   "text": "Дұрыс, осы рейстің бағасынан он пайыз жеңілдік жасаймыз, келістік."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Жақсы. Мұны қағазға түсіру керек, ауызша жетпейді."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Әрине. Мен қосымша келісімді дайындап, ертең түске дейін сізге жіберемін."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Жарайды, Арман, күтемін. На почту жіберіңіз."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Жақсы. Естеріңізге салайын, рейстің бағасы бір миллион сегіз жүз мың теңге болатын."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Иә, солай. Бухгалтер пересчитает, мен айтамын."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Рахмет. Тағы не керек сізге менен?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Арман, маған жүргізушінің нөмірін бүгін кешке дейін жіберіңізші, на всякий случай."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Жақсы, жіберемін, машинаның мәліметін де қосамын."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Рахмет, сонда тыныш боламын."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Менде де бір өтініш бар. Динара ханым, түсіруге грузчиктерді сіз дайындап қоя аласыз ба?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Иә, қоймашыға айтамын, дайындаймыз."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Керемет. Сосын, Динара ханым, келісімге қол қойып, жұмаға дейін қайтарып жіберсеңіз, біз счётты түзетеміз."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Жарайды, қол қойып, сканын жіберемін. Тағы бір сұрақ: қаңтарда келесі партия бар ғой, тағы осылай бола ма?"
+  },
+  {
+   "speaker": "Арман",
+   "text": "Болмауы керек. Бірақ қыста жол қиын, сондықтан басқа вариант ұсынайын."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Қандай вариант?"
+  },
+  {
+   "speaker": "Арман",
+   "text": "Вагонмен жіберсек, шекарада кезек аз, так надёжнее."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Бағасы ше? Қымбат емес пе?"
+  },
+  {
+   "speaker": "Арман",
+   "text": "Шамамен бірдей, чуть-чуть арзан болуы да мүмкін."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Онда солай жасайық, маған стабильность маңызды."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Жақсы, онда қаңтардағы келесі партияны темір жолмен жібереміз."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Келістік, солай болсын."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Тағы да кешірім сұраймын, ыңғайсыздық үшін."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Ладно, бывает. Главное, енді кешікпесін."
+  },
+  {
+   "speaker": "Арман",
+   "text": "Кешікпейді, өзім бақылаймын. Сау болыңыз!"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Сау болыңыз, Арман."
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "жүк он екінші желтоқсанда келу керек еді",
+   "turn": 5,
+   "summary_en": "Under the contract the cargo was due on the twelfth of December.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "машина шекарада тұрып қалды, таможня құжаттарды ұзақ тексерді",
+   "turn": 6,
+   "summary_en": "The delay happened because the truck was held at the border while customs checked the documents for a long time.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "барлығы жиырма екі тонна ұн келу керек",
+   "turn": 9,
+   "summary_en": "The shipment is twenty-two tonnes of flour in total.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "жүк сізге сәрсенбі күні жетеді деп ойлаймын",
+   "turn": 12,
+   "summary_en": "Arman first said the cargo would arrive on Wednesday; he withdrew this because of road conditions and it was replaced with Thursday morning.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "жүкті бейсенбі күні таңертең сіздің складқа жеткіземіз",
+   "turn": 18,
+   "summary_en": "The cargo will be delivered to the client's warehouse on Thursday morning.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Жеткізу бағасынан бес пайыз жеңілдік жасай аламыз",
+   "turn": 20,
+   "summary_en": "Arman offered a five percent discount as compensation; the client rejected it and ten percent was agreed instead.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "осы рейстің бағасынан он пайыз жеңілдік жасаймыз",
+   "turn": 26,
+   "summary_en": "A ten percent discount on the price of this trip is agreed as compensation for the delay.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "қосымша келісімді дайындап, ертең түске дейін сізге жіберемін",
+   "turn": 28,
+   "summary_en": "Arman must prepare the supplementary agreement and send it to the client by noon tomorrow.",
+   "owner": "Арман",
+   "deadline_words": "ертең түске дейін"
+  },
+  {
+   "kind": "fact",
+   "anchor": "рейстің бағасы бір миллион сегіз жүз мың теңге",
+   "turn": 30,
+   "summary_en": "The price of the trip is one million eight hundred thousand tenge.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "жүргізушінің нөмірін бүгін кешке дейін жіберіңізші",
+   "turn": 33,
+   "summary_en": "Arman must send the driver's phone number to the client by this evening.",
+   "owner": "Арман",
+   "deadline_words": "бүгін кешке дейін"
+  },
+  {
+   "kind": "task",
+   "anchor": "түсіруге грузчиктерді сіз дайындап қоя аласыз ба",
+   "turn": 36,
+   "summary_en": "Dinara must arrange loaders for unloading the cargo (no deadline stated).",
+   "owner": "Динара",
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "келісімге қол қойып, жұмаға дейін қайтарып жіберсеңіз",
+   "turn": 38,
+   "summary_en": "Dinara must sign the supplementary agreement and return it by Friday.",
+   "owner": "Динара",
+   "deadline_words": "жұмаға дейін"
+  },
+  {
+   "kind": "task",
+   "anchor": "біз счётты түзетеміз",
+   "turn": 38,
+   "summary_en": "Arman's company must correct the invoice after the signed agreement is returned (no deadline stated).",
+   "owner": "Арман",
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "қаңтардағы келесі партияны темір жолмен жібереміз",
+   "turn": 46,
+   "summary_en": "The next batch in January will be shipped by rail.",
+   "owner": null,
+   "deadline_words": null
+  }
+ ]
+}

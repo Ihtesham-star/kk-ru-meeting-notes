@@ -1,0 +1,336 @@
+{
+ "id": "mixed-1-1",
+ "language": "mixed",
+ "setting": "a school teachers planning meeting before exams",
+ "checked": true,
+ "checker_problems": [
+  "All 12 anchors are exact and occur once; all kinds, owners and deadlines match the script. No digits in the turns.",
+  "The Zhanar task is phrased as a question ('жасап бересің бе'), but she accepts in the next turn, so it is a valid task with no deadline.",
+  "Two supporting facts were missing from the key (the sports day on the proposed mock-exam date, and Nurlan being away on a course); added."
+ ],
+ "language_note": "Kazakh is natural and correctly spelled overall. One unnatural phrase: 'сынып ұзақ шықты' (meant 'the lesson ran long'; natural would be 'сабақ ұзаққа созылды'). 'Тогда он жетісінде?' is colloquial but correct. No clear spelling mistakes.",
+ "turns": [
+  {
+   "speaker": "Гүлнар",
+   "text": "Қайырлы күн, коллегалар! Отырыңыздар, бәрі жиналды ма?"
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Сәлеметсіз бе, Гүлнар апай. Нұрлан ағай сабақтан шығып келе жатыр."
+  },
+  {
+   "speaker": "Болат",
+   "text": "Бүгін суық қой, кабинетте вообще мұз сияқты."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Иә, батарея еле-еле жылытады, балалар күртешемен отыр."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Кешіріңіздер, кешігіп қалдым, сынып ұзақ шықты."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Ештеңе етпейді. Сонымен, емтихандарға дайындық. Хат бойынша бірінші емтихан жиырма тоғызыншы мамырда басталады."
+  },
+  {
+   "speaker": "Болат",
+   "text": "Ой, уже совсем скоро, уақыт аз қалды ғой."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Иә, аз. Биыл тоғызыншы сыныптарда барлығы сексен төрт оқушы емтихан тапсырады."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Ой, көп қой! Былтыр аз болған сияқты."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Биыл көп, иә. Сондықтан пробный емтихан өткізу керек. Қашан жасаймыз?"
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Меніңше пробный емтиханды он бесінші мамырда өткізейік, сәрсенбі күні."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Ол күні болмайды, спартакиада ғой, балалардың жартысы стадионда болады."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "А, точно, ұмытып кетіппін."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Тогда он жетісінде? Жұма күні, сабақ та аз."
+  },
+  {
+   "speaker": "Болат",
+   "text": "Жұма нормально, менде де окно бар."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Жақсы, пробный емтиханды он жетінші мамырда өткіземіз, келістік пе?"
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Келістік."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Иә, дұрыс, мен де қолдаймын."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Енді тапсырмалар. Математикадан варианттарды кім дайындайды?"
+  },
+  {
+   "speaker": "Болат",
+   "text": "Мен дайындаймын, это же мой предмет."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Жақсы, онда Болат математикадан төрт вариантты оныншы мамырға дейін дайындайды."
+  },
+  {
+   "speaker": "Болат",
+   "text": "Оныншыға дейін... ну ладно, үлгеремін, былтырғы база бар."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Қазақ тілінен ше? Сәуле, сен эссе тақырыптарын келесі дүйсенбіге дейін жібер."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Жарайды, дайын материал бар менде, тек жаңартамын."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Гүлнар апай, ал консультациялар қалай болады? Балалар сұрап жатыр."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Иә, сол туралы айтайын деп едім. Қалай ыңғайлы сіздерге?"
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Аптасына екі рет жеткілікті шығар, сабақтан кейін."
+  },
+  {
+   "speaker": "Болат",
+   "text": "Иә, нормально, көп болса мұғалімдер де шаршайды."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Мен де қарсы емеспін."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Онда шештік, консультациялар аптасына екі рет сабақтан кейін болады."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Жақсы. Қай күндері, қай кабинетте?"
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Оны кестеден көресіздер. Жанар, консультация кестесін сен жасап бересің бе?"
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Иә, жасаймын, проблем жоқ."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Рахмет. Енді ата-аналар жиналысы туралы."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Ата-аналарға ерте хабарлау керек, а то потом жалуются."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Иә. Ата-аналар жиналысын Нұрлан ағай жүргізсін деп ойлап едім."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Ой, мен ол аптада курста боламын, Астанаға кетемін. Не смогу, извините."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "А, да, приказ келген еді ғой. Онда кім жүргізеді?"
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Сәуле жүргізсін, ол сынып жетекшісі, ата-аналарды жақсы таниды."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Ну... жарайды, мен жүргізейін."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Жақсы, онда ата-аналар жиналысын Сәуле жүргізеді, шештік."
+  },
+  {
+   "speaker": "Болат",
+   "text": "Дұрыс шешім."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Тағы бір мәселе — кабинеттер. Бізге неше кабинет береді екен?"
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Мен завхоздан сұрадым, емтиханға алты кабинет бөлінеді деді."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Жетеді. Нұрлан, сіз кабинеттердегі камераларды осы жұмаға дейін тексеріп шығыңызшы."
+  },
+  {
+   "speaker": "Нұрлан",
+   "text": "Жақсы, курсқа кетпей тұрып қарап шығамын."
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Былтыр камера істемей қалып, такая проблема болған еді."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Иә, сондықтан ерте тексеру керек. Басқа сұрақ бар ма?"
+  },
+  {
+   "speaker": "Болат",
+   "text": "Жоқ сияқты. Всё понятно."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Менде де жоқ."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Онда рахмет бәріңізге, жұмысқа сәттілік!"
+  },
+  {
+   "speaker": "Жанар",
+   "text": "Рахмет, сау болыңыздар!"
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "бірінші емтихан жиырма тоғызыншы мамырда басталады",
+   "turn": 5,
+   "summary_en": "The first exam starts on the twenty-ninth of May.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "барлығы сексен төрт оқушы емтихан тапсырады",
+   "turn": 7,
+   "summary_en": "Eighty-four ninth-grade students will sit the exams this year.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "пробный емтиханды он бесінші мамырда өткізейік",
+   "turn": 10,
+   "summary_en": "Zhanar proposed holding the mock exam on the fifteenth of May; rejected because of the sports event, replaced with the seventeenth.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "спартакиада ғой, балалардың жартысы стадионда болады",
+   "turn": 11,
+   "summary_en": "On the fifteenth of May there is a school sports day and half of the pupils will be at the stadium.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "пробный емтиханды он жетінші мамырда өткіземіз",
+   "turn": 15,
+   "summary_en": "The mock exam will be held on the seventeenth of May.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "математикадан төрт вариантты оныншы мамырға дейін дайындайды",
+   "turn": 20,
+   "summary_en": "Bolat must prepare four maths exam variants by the tenth of May.",
+   "owner": "Болат",
+   "deadline_words": "оныншы мамырға дейін"
+  },
+  {
+   "kind": "task",
+   "anchor": "эссе тақырыптарын келесі дүйсенбіге дейін жібер",
+   "turn": 22,
+   "summary_en": "Saule must send the Kazakh language essay topics by next Monday.",
+   "owner": "Сәуле",
+   "deadline_words": "келесі дүйсенбіге дейін"
+  },
+  {
+   "kind": "decision",
+   "anchor": "консультациялар аптасына екі рет сабақтан кейін болады",
+   "turn": 29,
+   "summary_en": "Consultations will be held twice a week after lessons.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "консультация кестесін сен жасап бересің бе",
+   "turn": 31,
+   "summary_en": "Zhanar must make the consultation schedule (no deadline stated).",
+   "owner": "Жанар",
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Ата-аналар жиналысын Нұрлан ағай жүргізсін деп ойлап едім",
+   "turn": 35,
+   "summary_en": "Gulnar proposed that Nurlan lead the parents' meeting; rejected because he will be away on a course, replaced by Saule.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "мен ол аптада курста боламын, Астанаға кетемін",
+   "turn": 36,
+   "summary_en": "Nurlan will be away on a training course in Astana during the week of the parents' meeting.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "онда ата-аналар жиналысын Сәуле жүргізеді",
+   "turn": 40,
+   "summary_en": "Saule will lead the parents' meeting.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "емтиханға алты кабинет бөлінеді деді",
+   "turn": 43,
+   "summary_en": "Six classrooms are allocated for the exams.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "кабинеттердегі камераларды осы жұмаға дейін тексеріп шығыңызшы",
+   "turn": 44,
+   "summary_en": "Nurlan must check the cameras in the exam classrooms by this Friday.",
+   "owner": "Нұрлан",
+   "deadline_words": "осы жұмаға дейін"
+  }
+ ]
+}

@@ -1,0 +1,345 @@
+{
+ "id": "ru-2-1",
+ "language": "ru",
+ "setting": "a software project stand-up and planning meeting",
+ "checked": true,
+ "checker_problems": [
+  "All 12 anchors are verbatim from a single turn and each occurs once; no digits in any turn.",
+  "All kinds, owners and deadlines in the key match the script.",
+  "Added a missing fact with a number: regression testing needs at least two days (the reason the Wednesday release was rejected).",
+  "Minor unkeyed commitments left out on purpose: Bauyrzhan 'заказчику я сам объясню' about the reports module (overlaps with his email task, no deadline), and Aliya's 'Уведомления подождут' (notifications work postponed). A tool that extracts them should not be penalised heavily."
+ ],
+ "language_note": "Russian only; not applicable. The Russian is natural and has no spelling mistakes.",
+ "turns": [
+  {
+   "speaker": "Тимур",
+   "text": "Всем привет. Меня слышно? Нурлан, ты с нами?"
+  },
+  {
+   "speaker": "Нурлан",
+   "text": "Да, привет, слышно хорошо, только камера у меня что-то не включается."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Ничего, обойдёмся без картинки. Как выходные прошли?"
+  },
+  {
+   "speaker": "Жанна",
+   "text": "Привет. На каток ходили всей семьёй, теперь еле хожу."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Добрый день всем. Давайте побыстрее, у меня потом созвон с заказчиком."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Хорошо, пошли по кругу. Алия, что у тебя?"
+  },
+  {
+   "speaker": "Алия",
+   "text": "Вчера закончила выгрузку заказов, сегодня, эм, хотела взяться за уведомления."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Что-нибудь мешает?"
+  },
+  {
+   "speaker": "Алия",
+   "text": "Нет, только тестовый сервер опять тормозит."
+  },
+  {
+   "speaker": "Нурлан",
+   "text": "У меня форма регистрации готова, но на телефоне кнопка уезжает за экран."
+  },
+  {
+   "speaker": "Жанна",
+   "text": "Да, я это видела, уже завела баг. И ещё парочку мелких по корзине."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Понял. Бауыржан, что у нас по общему состоянию?"
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Смотрите, в бэклоге у нас осталось тридцать две задачи, это много."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "А по срокам что?"
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Напомню, демо для заказчика назначено на восемнадцатое января, двигать его нельзя."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Тогда релиз надо выпускать уже на этой неделе. Предлагаю выкатить релиз в среду вечером."
+  },
+  {
+   "speaker": "Жанна",
+   "text": "В среду я не успею всё проверить, честно. На регресс нужно минимум два дня."
+  },
+  {
+   "speaker": "Алия",
+   "text": "И платежи ещё не готовы, их вообще никто не взял."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Хм, ладно, убедили. Тогда когда реально?"
+  },
+  {
+   "speaker": "Жанна",
+   "text": "В пятницу, причём с утра, чтобы днём можно было чинить, если что-то сломается."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Меня пятница устраивает."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Договорились: релиз выкатываем в пятницу утром."
+  },
+  {
+   "speaker": "Нурлан",
+   "text": "Окей, так спокойнее."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Теперь платежи. Кто берёт шлюз?"
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Может, интеграцию с платёжным шлюзом отдадим Нурлану? Он как раз освободился."
+  },
+  {
+   "speaker": "Нурлан",
+   "text": "Ой, я бы не стал. Я серверную часть этого шлюза вообще не знаю, буду неделю разбираться."
+  },
+  {
+   "speaker": "Алия",
+   "text": "Давайте я возьму, я с ним в прошлом проекте работала. Уведомления подождут."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Точно, так лучше. Алия, тогда закончи интеграцию с платёжным шлюзом до вторника."
+  },
+  {
+   "speaker": "Алия",
+   "text": "До вторника успею, если сервер не подведёт."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Кстати, про сервер. Лимит на облако у нас сто пятьдесят тысяч тенге в месяц, больше не дадут."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Понял, будем иметь в виду."
+  },
+  {
+   "speaker": "Нурлан",
+   "text": "А мне тогда чем заняться?"
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Нурлан, почини, пожалуйста, вёрстку формы регистрации на мобильных."
+  },
+  {
+   "speaker": "Нурлан",
+   "text": "Хорошо, займусь."
+  },
+  {
+   "speaker": "Жанна",
+   "text": "И автотестов на вход у нас до сих пор нет, я каждый раз руками всё прохожу."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Жанна, напиши тогда автотесты на авторизацию к четырнадцатому января."
+  },
+  {
+   "speaker": "Жанна",
+   "text": "К четырнадцатому — нормально, успею."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Ещё вопрос. Модуль отчётов. В этот релиз он влезает?"
+  },
+  {
+   "speaker": "Алия",
+   "text": "Нет, там ещё работы и работы."
+  },
+  {
+   "speaker": "Нурлан",
+   "text": "С моей стороны даже макетов пока нет."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Тогда не мучаемся. Модуль отчётов переносим на следующий спринт, все согласны?"
+  },
+  {
+   "speaker": "Жанна",
+   "text": "Согласна."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Да, заказчику я сам объясню."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "И про спринты. Недельные нас душат, мы только и делаем, что планируем."
+  },
+  {
+   "speaker": "Алия",
+   "text": "Я давно говорю, давайте по две недели."
+  },
+  {
+   "speaker": "Нурлан",
+   "text": "Поддерживаю."
+  },
+  {
+   "speaker": "Жанна",
+   "text": "Мне тоже удобнее, регресс хотя бы будет помещаться."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Решили: с нового года переходим на двухнедельные спринты."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Хорошо, разумно."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Бауыржан, и отправь заказчику письмо с новой датой релиза сегодня до шести вечера."
+  },
+  {
+   "speaker": "Бауыржан",
+   "text": "Отправлю, как раз после созвона."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Вопросы есть?"
+  },
+  {
+   "speaker": "Жанна",
+   "text": "Нет."
+  },
+  {
+   "speaker": "Нурлан",
+   "text": "Всё понятно."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Тогда всем спасибо, работаем."
+  },
+  {
+   "speaker": "Алия",
+   "text": "Пока!"
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "в бэклоге у нас осталось тридцать две задачи",
+   "turn": 12,
+   "summary_en": "Thirty-two tasks remain in the backlog.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "демо для заказчика назначено на восемнадцатое января",
+   "turn": 14,
+   "summary_en": "The customer demo is scheduled for the eighteenth of January and cannot be moved.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Предлагаю выкатить релиз в среду вечером",
+   "turn": 15,
+   "summary_en": "Timur proposed rolling out the release on Wednesday evening; rejected because testing would not be finished, and Friday morning was agreed instead.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "На регресс нужно минимум два дня",
+   "turn": 16,
+   "summary_en": "Regression testing needs at least two days.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "релиз выкатываем в пятницу утром",
+   "turn": 21,
+   "summary_en": "The release will be rolled out on Friday morning.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "интеграцию с платёжным шлюзом отдадим Нурлану",
+   "turn": 24,
+   "summary_en": "Timur proposed giving the payment gateway integration to Nurlan; rejected because he does not know the gateway's server side, and Aliya took it instead.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "закончи интеграцию с платёжным шлюзом до вторника",
+   "turn": 27,
+   "summary_en": "Aliya must finish the payment gateway integration by Tuesday.",
+   "owner": "Алия",
+   "deadline_words": "до вторника"
+  },
+  {
+   "kind": "fact",
+   "anchor": "Лимит на облако у нас сто пятьдесят тысяч тенге в месяц",
+   "turn": 29,
+   "summary_en": "The cloud spending limit is one hundred fifty thousand tenge per month.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "вёрстку формы регистрации на мобильных",
+   "turn": 32,
+   "summary_en": "Nurlan must fix the layout of the registration form on mobile devices (no deadline stated).",
+   "owner": "Нурлан",
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "автотесты на авторизацию к четырнадцатому января",
+   "turn": 35,
+   "summary_en": "Zhanna must write automated tests for authorization by the fourteenth of January.",
+   "owner": "Жанна",
+   "deadline_words": "к четырнадцатому января"
+  },
+  {
+   "kind": "decision",
+   "anchor": "Модуль отчётов переносим на следующий спринт",
+   "turn": 40,
+   "summary_en": "The reports module is moved to the next sprint and is not part of this release.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "с нового года переходим на двухнедельные спринты",
+   "turn": 47,
+   "summary_en": "From the new year the team switches to two-week sprints.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "отправь заказчику письмо с новой датой релиза сегодня до шести вечера",
+   "turn": 49,
+   "summary_en": "Bauyrzhan must send the customer an email with the new release date today before six in the evening.",
+   "owner": "Бауыржан",
+   "deadline_words": "сегодня до шести вечера"
+  }
+ ]
+}

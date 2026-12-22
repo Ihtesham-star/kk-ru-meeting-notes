@@ -1,0 +1,321 @@
+{
+ "id": "mixed-2-0",
+ "language": "mixed",
+ "setting": "Clinic department morning meeting (planning meeting of a hospital department, invented staff)",
+ "checked": true,
+ "checker_problems": [
+  "All 12 anchors checked: each is copied exactly from one turn and occurs once. No anchor fixes needed.",
+  "All kinds, owners and deadlines match the script. No digits in the turns.",
+  "Not added to the key because the tasks already cover them: the ward six monitor fault ('алтыншы палатадағы монитор тағы өшіп қалды') and the low stock of saline, syringes and gloves ('Физраствор мен шприцтер азайып қалды'). A summary may list these as facts; the scorer should not count them as errors.",
+  "The New Year corporate party is explicitly left for later ('ол туралы кейін'); nothing was decided on it, so it is not in the key."
+ ],
+ "language_note": "Kazakh is natural and correctly spelled; code-switching is realistic. Only small points: 'расходникам бюджет бекітілді' puts a Russian dative form inside a Kazakh clause ('расходниктерге' would be more natural), and 'медсёстраларға' is a colloquial hybrid plural. No clear spelling or grammar mistakes.",
+ "turns": [
+  {
+   "speaker": "Гүлнар",
+   "text": "Қайырлы таң, коллеги! Бәрі келді ме, бастаймыз ба?"
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Қайырлы таң. Данияр ғана жоқ, қазір келеді, төменде кофе алып жатыр."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Келдім, келдім, извините. Бүгін пробка жуткая, қар жауып тұр ғой."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Жарайды, отыр. Иә, қар қалың, мен де әрең жеттім. Айгерім, түнгі смена қалай өтті?"
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Түн тыныш өтті, вообще-то. Бөлімшеде қазір отыз екі науқас жатыр. Приёмныйдан түнде ешкім түскен жоқ."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Жақсы. Бүгін выписка бар ма?"
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Иә, бірнеше адам шығады, құжаттары дайын, тек подпись керек."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Жақсы. Енді уақыт туралы. Мен планёрканы жеті жарымға ауыстырайық деп ойлап едім."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Ой, жеті жарым тым ерте ғой. Ночная смена ещё не сдаёт в это время."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Согласна, медсёстры не успеют передать смену. Может, чуть позже сделаем?"
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Сегіз он бес болсын, давайте. Обходқа дейін бәрібір үлгереміз."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Хорошо, убедили. Значит, планёрка ертеңнен бастап сегіз он бесте басталады, договорились."
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Келістік, медсёстраларға да ыңғайлы."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Келесі мәселе — дәрі-дәрмек. Айгерім, запас қалай?"
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Физраствор мен шприцтер азайып қалды. Перчатки тоже заканчиваются, заявка жазу керек."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Айгерім, сен заявканы бейсенбіге дейін аптекаға тапсыршы, жарай ма?"
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Жарайды, тапсырамын, тізімі дайын дерлік."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Кстати, расходникам бюджет бекітілді. Осы айға төрт жүз сексен мың теңге бөлінді."
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "О, жақсы, онда перчаткаларды да көбірек жазамын."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Аз емес, жетеді деп ойлаймын. Тек үнемдеп жұмсаңдар."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Между прочим, алтыншы палатадағы монитор тағы өшіп қалды. Экраны жыпылықтап, сосын сөнеді."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Опять? Данияр, тогда ты сам позвони технику, пусть посмотрит нормально."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Хорошо, позвоню. Өткен жолы да солай болған."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Енді жаңа жыл кезекшілігі. Мерекеде кім қалады, шештіңдер ме?"
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "График бойынша отыз бірінші желтоқсанда Ерлан кезекші болсын деп жазып қойдым."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Ой, жоқ, мен өткен жылы да жаңа жылда кезекші болдым ғой. Это несправедливо."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Рас, Ерлан былтыр тұрды. Қатарынан қоюға болмайды, конечно. Басқа кім бар?"
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Ладно, мен тұрайын. Балаларым ауылда, всё равно үйде жалғызбын."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Рахмет, Данияр. Значит, решили: жаңа жыл түні Данияр кезекшілікке шығады."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Спасибо, брат, қарыздармын саған."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Торт аласың, короче. Үлкенін."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Ерлан, оның орнына қаңтардың кезекшілік графигін жұма күні түске дейін жасап маған жібер."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Жақсы, жасаймын, отпусктарды да ескеремін, не переживайте."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Сәуле, тоқсандық отчёт не болды?"
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Жартысы дайын. Статистика бөлімінен цифрлар күтіп отырмын, обещали сегодня."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Срок жақын. Сәуле, отчётты жиырма бесінші желтоқсанға дейін бас дәрігерге өткізу керек."
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Үлгеремін, думаю. Цифрлар келсе болды."
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Жаңа УЗИ аппараты туралы жаңалық бар ма?"
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Иә, поставщик кеше хабарласты. Аппарат жиырма сегізінші желтоқсанда келеді."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Наконец-то! Көптен күттік қой. Қазір науқастарды басқа корпусқа жіберіп жүрміз."
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Иә, очередь да үлкен сол жақта."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Тапсыру журналы туралы да айтайықшы. Қағазға жазу көп уақыт алады."
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Да, медсёстры жалуются. Электронды түрде толтырсақ қайтеді?"
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Программа дайын тұр, вообще-то, тек қолданбай жүрміз. Компьютерлер де постта бар."
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Давайте так: бірінші қаңтардан бастап журналды тек электронды түрде толтырамыз. Қарсы емессіздер ме?"
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Қарсы емеспін, давно пора."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Мен де за, қағаздан шаршадық."
+  },
+  {
+   "speaker": "Айгерім",
+   "text": "Жақсы, мен де келісемін, қыздар үйреніп алады."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Айтпақшы, жаңа жылдық корпоратив бола ма биыл?"
+  },
+  {
+   "speaker": "Гүлнар",
+   "text": "Болады, бірақ ол туралы кейін, қазір жұмыс. Тағы сұрақ бар ма? Жоқ па? Онда обходқа барайық."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Барайық. Всем хорошего дня, коллеги!"
+  },
+  {
+   "speaker": "Сәуле",
+   "text": "Рахмет, сәттілік бәріңе!"
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "Бөлімшеде қазір отыз екі науқас жатыр",
+   "turn": 4,
+   "summary_en": "There are currently thirty-two patients in the department.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "планёрканы жеті жарымға ауыстырайық деп ойлап едім",
+   "turn": 7,
+   "summary_en": "Gulnar proposed moving the morning meeting to half past seven; this was rejected as too early and replaced by eight fifteen.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "планёрка ертеңнен бастап сегіз он бесте басталады",
+   "turn": 11,
+   "summary_en": "Starting tomorrow the morning meeting begins at eight fifteen.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "сен заявканы бейсенбіге дейін аптекаға тапсыршы",
+   "turn": 15,
+   "summary_en": "Aigerim must submit the medicines and supplies request to the pharmacy by Thursday.",
+   "owner": "Айгерім",
+   "deadline_words": "бейсенбіге дейін"
+  },
+  {
+   "kind": "fact",
+   "anchor": "Осы айға төрт жүз сексен мың теңге бөлінді",
+   "turn": 17,
+   "summary_en": "Four hundred eighty thousand tenge has been allocated for consumables this month.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "тогда ты сам позвони технику",
+   "turn": 21,
+   "summary_en": "Daniyar must call the technician about the faulty monitor in ward six (no deadline given).",
+   "owner": "Данияр",
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "отыз бірінші желтоқсанда Ерлан кезекші болсын деп жазып қойдым",
+   "turn": 24,
+   "summary_en": "Saule had scheduled Erlan for duty on the thirty-first of December; this was rejected because he was on duty last New Year, and Daniyar took it instead.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "жаңа жыл түні Данияр кезекшілікке шығады",
+   "turn": 28,
+   "summary_en": "Daniyar will be on duty on New Year's night.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "қаңтардың кезекшілік графигін жұма күні түске дейін жасап",
+   "turn": 31,
+   "summary_en": "Erlan must prepare the January duty schedule and send it to Gulnar by Friday noon.",
+   "owner": "Ерлан",
+   "deadline_words": "жұма күні түске дейін"
+  },
+  {
+   "kind": "task",
+   "anchor": "отчётты жиырма бесінші желтоқсанға дейін бас дәрігерге өткізу керек",
+   "turn": 35,
+   "summary_en": "Saule must hand the quarterly report to the chief physician by the twenty-fifth of December.",
+   "owner": "Сәуле",
+   "deadline_words": "жиырма бесінші желтоқсанға дейін"
+  },
+  {
+   "kind": "fact",
+   "anchor": "Аппарат жиырма сегізінші желтоқсанда келеді",
+   "turn": 38,
+   "summary_en": "The new ultrasound machine arrives on the twenty-eighth of December.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "бірінші қаңтардан бастап журналды тек электронды түрде толтырамыз",
+   "turn": 44,
+   "summary_en": "From the first of January the handover journal is filled in electronically only.",
+   "owner": null,
+   "deadline_words": null
+  }
+ ]
+}

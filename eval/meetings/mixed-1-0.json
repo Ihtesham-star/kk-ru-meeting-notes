@@ -1,0 +1,340 @@
+{
+ "id": "mixed-1-0",
+ "language": "mixed",
+ "setting": "a weekly sales team meeting at a trading company",
+ "checked": true,
+ "checker_problems": [
+  "All 12 anchors are exact and occur once; all kinds, owners and deadlines match the script. No digits in the turns.",
+  "Two clear facts (the reasons for the sales shortfall) were missing from the key; added.",
+  "Not added, minor: Yerlan agrees to give Timur the prices and to put the meeting in the calendar; the supplier date and the corporate party are deferred without a decision."
+ ],
+ "language_note": "Kazakh is natural office speech and correctly spelled; no clear mistakes. Only style remarks: 'календарьға' is a Russian loan with a Kazakh ending (acceptable in speech; standard is 'күнтізбеге'), and 'қарыз' as a predicate without 'болып тұр' is colloquial but fine.",
+ "turns": [
+  {
+   "speaker": "Айгүл",
+   "text": "Сәлеметсіздер ме, бәріңіз келдіңіздер ме? Тимур қайда жүр?"
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Сәлем! Тимур қазір келеді, төменде кофе алып жатыр."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Келдім, келдім, извините. Пробки сегодня ужасные, қар жауып тұр ғой."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Жарайды, бастайық. Ерлан, өткен аптаның сатылымы қалай болды?"
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Короче, өткен аптада он сегіз миллион теңгеге саттық, бұл планнан аз, честно говоря."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Аз екен. Себебі не деп ойлайсың?"
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Ну, бір үлкен дүкен заказды кейінге қалдырды, оларда инвентаризация жүріп жатыр."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Иә, және складта тауар жетпей қалды, особенно шырындар мен су."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Түсінікті. Данияр, сен поставщикпен сөйлестің бе?"
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Сөйлестім. Олар жаңа партияны жиырма үшінші желтоқсанда жібереміз деді, ертерек мүмкін емес."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Ой, это поздно, Жаңа жылға дейін сатып үлгермейміз ғой."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Білемін, бірақ басқа амал жоқ, заводта кезек."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Жақсы, оны кейін қараймыз. Енді акция туралы сөйлесейік. Мадина, сенің ұсынысың қандай еді?"
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Мен оптовиктерге он пайыз жеңілдік берейік деп ойладым, мереке алдында жақсы сатылады."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Мадина, бұл көп қой, маржа вообще қалмайды бізде."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Согласен, слишком много. Меніңше жеті пайыз жетеді."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Хм... ну, мүмкін. Жеті болса да клиенттерге қызық болады, наверное."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Онда шештік, оптовиктерге жеңілдік жеті пайыз болады. Барлығы келісе ме?"
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Келісемін."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Да, нормально, мен де қарсы емеспін."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Мадина, сен акцияның шарттарын жазып, сәрсенбіге дейін маған жібер."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Жарайды, жасаймын, шаблон бар менде."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Енді жаңа клиенттер. Тимур, әлгі құрылыс компаниясы не деді?"
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Олар қызығып отыр, но хотят коммерческое предложение с ценами на весь год."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Жақсы жаңалық. Тимур, сен оларға коммерческое предложение жұмаға дейін дайындап бер."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Жұмаға дейін... иә, үлгеремін, бағаларды Ерланнан аламын."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Беремін, проблем жоқ. Айтпақшы, дебиторка туралы айтайын ба?"
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Иә, айт, не болып жатыр?"
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Шымкенттегі бір клиент бізге әлі төрт миллион екі жүз мың теңге қарыз."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Ого. Қашаннан бері төлемей жүр?"
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Күзден бері. Звоню, а они трубку не берут."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Может, оларға тауар жіберуді тоқтатайық? Әйтпесе қарыз өсе береді."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Дұрыс айтасың. Давайте так: қарызын толық жаппайынша оларға жаңа тауар жібермейміз."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Келістік, мен де солай ойлаймын."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Логично, басқа жол жоқ."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Ерлан, сен оларға ресми хат жаз, претензия сияқты."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Жақсы, жазамын. Алдымен юристке көрсетіп алайын."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Енді соңғы сұрақ. Мереке алдында тағы қашан жиналамыз?"
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Келесі жиналысты дүйсенбі күні таңертең өткізейік, әдеттегідей."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Дүйсенбіде мен складта боламын, инвентаризация. Не получится."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Мен де дүйсенбіде клиентке барамын, кешіріңіздер."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Онда сейсенбі ше? Таңертең, сағат онда?"
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Сейсенбі маған ыңғайлы."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Маған да подходит."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Жарайды, келесі жиналыс сейсенбі күні сағат онда болады."
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Жазып алдым, календарьға қосамын."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Данияр, тағы бір нәрсе: склад қалдықтарының отчётын бейсенбіге дейін дайындап қой."
+  },
+  {
+   "speaker": "Данияр",
+   "text": "Жақсы, болады, кесте түрінде жасаймын."
+  },
+  {
+   "speaker": "Тимур",
+   "text": "Ал корпоратив туралы айтпаймыз ба?"
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Ха-ха, оны кейін, чатта талқылаймыз."
+  },
+  {
+   "speaker": "Мадина",
+   "text": "Ладно, тогда я пошла, клиент күтіп отыр."
+  },
+  {
+   "speaker": "Айгүл",
+   "text": "Барлығына рахмет, жақсы жұмыс күні болсын!"
+  },
+  {
+   "speaker": "Ерлан",
+   "text": "Рахмет, сау болыңыздар."
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "өткен аптада он сегіз миллион теңгеге саттық",
+   "turn": 4,
+   "summary_en": "Last week's sales were eighteen million tenge, below plan.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "бір үлкен дүкен заказды кейінге қалдырды",
+   "turn": 6,
+   "summary_en": "One large store postponed its order because it is doing a stock-take; this is one reason sales were low.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "складта тауар жетпей қалды, особенно шырындар мен су",
+   "turn": 7,
+   "summary_en": "The warehouse ran short of goods, especially juices and water.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "жаңа партияны жиырма үшінші желтоқсанда жібереміз деді",
+   "turn": 9,
+   "summary_en": "The supplier will ship the new batch on the twenty-third of December.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "оптовиктерге он пайыз жеңілдік берейік деп ойладым",
+   "turn": 13,
+   "summary_en": "Madina proposed a ten percent discount for wholesalers; it was rejected as too high and replaced with seven percent.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "оптовиктерге жеңілдік жеті пайыз болады",
+   "turn": 17,
+   "summary_en": "The wholesaler discount for the promotion will be seven percent.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "акцияның шарттарын жазып, сәрсенбіге дейін маған жібер",
+   "turn": 20,
+   "summary_en": "Madina must write up the promotion terms and send them to Aigul by Wednesday.",
+   "owner": "Мадина",
+   "deadline_words": "сәрсенбіге дейін"
+  },
+  {
+   "kind": "task",
+   "anchor": "оларға коммерческое предложение жұмаға дейін дайындап бер",
+   "turn": 24,
+   "summary_en": "Timur must prepare a commercial proposal for the construction company by Friday.",
+   "owner": "Тимур",
+   "deadline_words": "жұмаға дейін"
+  },
+  {
+   "kind": "fact",
+   "anchor": "бізге әлі төрт миллион екі жүз мың теңге қарыз",
+   "turn": 28,
+   "summary_en": "A client in Shymkent still owes the company four million two hundred thousand tenge.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "қарызын толық жаппайынша оларға жаңа тауар жібермейміз",
+   "turn": 32,
+   "summary_en": "No new goods will be shipped to the debtor client until the debt is fully paid.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "сен оларға ресми хат жаз, претензия сияқты",
+   "turn": 35,
+   "summary_en": "Yerlan must write an official claim letter to the debtor client (no deadline stated).",
+   "owner": "Ерлан",
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Келесі жиналысты дүйсенбі күні таңертең өткізейік",
+   "turn": 38,
+   "summary_en": "Madina proposed holding the next meeting on Monday morning; rejected because Daniyar and Timur are unavailable, replaced with Tuesday.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "келесі жиналыс сейсенбі күні сағат онда болады",
+   "turn": 44,
+   "summary_en": "The next meeting will be on Tuesday at ten o'clock.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "склад қалдықтарының отчётын бейсенбіге дейін дайындап қой",
+   "turn": 46,
+   "summary_en": "Daniyar must prepare the warehouse stock report by Thursday.",
+   "owner": "Данияр",
+   "deadline_words": "бейсенбіге дейін"
+  }
+ ]
+}

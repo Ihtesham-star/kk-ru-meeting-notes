@@ -1,0 +1,325 @@
+{
+ "id": "kk-1-2",
+ "language": "kk",
+ "setting": "a phone call between a logistics manager and a client about a delayed delivery",
+ "checked": true,
+ "checker_problems": [
+  "All 12 anchors are exact, single-occurrence copies from one turn; no digits in the turns.",
+  "Missing fact added: the truck broke down on the road and was stuck in Shymkent (reason for the delay).",
+  "Missing fact added: the client's new shop opens on Saturday (reason Monday was rejected).",
+  "Minor, not added: Askhat will pass Dinara's number to the driver; the driver confirmed nothing is missing from the cargo."
+ ],
+ "language_note": "Kazakh is natural phone-call style and correctly spelled with proper Kazakh letters. No clear mistakes. 'жүйке қаншама' is elliptical colloquial speech, acceptable.",
+ "turns": [
+  {
+   "speaker": "Асхат",
+   "text": "Алло, сәлеметсіз бе! «Жол Транс» компаниясы, Асхат тыңдап тұр."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Сәлеметсіз бе, Асхат. Бұл Динара ғой, «Үй Сәні» дүкенінен."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Ә, Динара ханым, амансыз ба? Дауысыңызды танымай қалдым."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Аманбыз, рақмет. Сәл тұмауратып жүрмін, содан шығар."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Ой, жазылып кетіңіз. Күн суытып кетті ғой өзі."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Иә, рақмет. Асхат, мен жүк жайында хабарласып тұрмын, өзіңіз де білетін шығарсыз."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Білемін, білемін... кешірім сұраймын, сізге өзім қоңырау шалайын деп отыр едім."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Шарт бойынша жүк үшінші қазанда келуі керек еді ғой."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Дұрыс айтасыз. Көлік жолда бұзылып, Шымкентте тұрып қалды."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Түсінемін, бірақ маған неге ешкім айтпады? Өзім іздеп жүрмін."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Ол біздің қателік, мойындаймын. Қазір көлік жөнделді, жүк жолда."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Жүк түгел ме? Тапсырыста қырық сегіз қорап бар, бәрі орнында ма?"
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Иә, түгел, жүргізуші кеше өзі санап шықты, ештеңе жоғалған жоқ."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Жақсы. Сонда қашан жетеді?"
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Ммм, есептеп көрсем... жүкті келесі дүйсенбіде жеткізіп берсек бола ма?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Жоқ, дүйсенбі тым кеш! Сенбіде жаңа дүкеніміз ашылады, тауар сөреде тұруы керек."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Ә, солай ма... онда тездету керек екен."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Иә, өтінемін, басқа амал жоқ."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Бір минут, жүргізушімен сөйлесіп алайын... Алло, тыңдап тұрсыз ба?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Иә, тыңдап тұрмын."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Жүргізуші түнде де жүремін дейді, жұмаға үлгереді екен."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Жұма болса жарайды, бірақ таңертең келсін, кешке емес."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Жақсы, келістік: жүк осы жұмада түске дейін жеткізіледі."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Келістік. Тағы бір мәселе, жүкті ескі қоймаға апармаңыздар."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Қайда апарамыз сонда?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Тікелей жаңа дүкенге, әйтпесе қайта тасып әуре боламыз."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Түсіндім, онда жүкті қоймаға емес, тікелей жаңа дүкенге түсіреміз."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Иә, дәл солай, сатушылар сол жерде күтіп тұрады."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Динара ханым, жаңа дүкеннің нақты мекенжайын маған хабарламамен жіберіп қойыңызшы."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Жақсы, жіберемін, картадағы белгісімен бірге."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Жүргізушіміз Болат бейсенбі күні кешке сізге қоңырау шалып, нақты уақытын айтады."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Дұрыс, нөмірім сізде бар ғой."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Бар, бар, оған беріп қоямын."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Енді ақша жайы. Жеткізу үшін жүз жиырма мың теңге төлегенбіз, ал жүк кешікті."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Иә, оны да ойладым. Өтемақы ретінде он пайыз жеңілдік жасайық."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Он пайыз аз ғой, Асхат. Біз жарнамаға ақша шығарып қойдық, жүйке қаншама."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Түсінемін... қанша болса дұрыс деп ойлайсыз?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Кемінде он бес пайыз болсын."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Жарайды, сіз тұрақты клиентсіз. Келістік, жеткізу құнынан он бес пайыз жеңілдік жасаймыз."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Рақмет, бұл әділ болды."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Есепшіміз Әсел жаңа шотты ертең кешке дейін сізге жібереді."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Жақсы. Асхат, кешігу себебі жазылған ресми хатты сәрсенбіге дейін жіберіңізші, басшылыққа көрсетуім керек."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Әрине, жазып жіберемін, мөрімен."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Онда бәрін анықтап алдық қой деймін."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Иә. Тағы да кешірім сұраймын, енді қайталанбайды."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Жарайды, болған іс болды. Тек жұмада кешікпесін."
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Кешікпейді, сөз беремін, өзім қадағалап отырамын."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Рақмет, Асхат. Сау болыңыз!"
+  },
+  {
+   "speaker": "Асхат",
+   "text": "Сау болыңыз, тез жазылып кетіңіз!"
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "Шарт бойынша жүк үшінші қазанда келуі керек еді",
+   "turn": 7,
+   "summary_en": "Under the contract the cargo was due to arrive on the third of October.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "Көлік жолда бұзылып, Шымкентте тұрып қалды",
+   "turn": 8,
+   "summary_en": "The delay was caused by the truck breaking down on the road and being stuck in Shymkent.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "Тапсырыста қырық сегіз қорап бар, бәрі орнында ма",
+   "turn": 11,
+   "summary_en": "The order consists of forty-eight boxes.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "жүкті келесі дүйсенбіде жеткізіп берсек бола ма",
+   "turn": 14,
+   "summary_en": "Askhat proposed delivering next Monday; Dinara rejected it because the new shop opens on Saturday, and delivery was moved to this Friday.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "Сенбіде жаңа дүкеніміз ашылады",
+   "turn": 15,
+   "summary_en": "The client's new shop opens on Saturday and the goods must be on the shelves by then.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "жүк осы жұмада түске дейін жеткізіледі",
+   "turn": 22,
+   "summary_en": "The cargo will be delivered this Friday before noon.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "жүкті қоймаға емес, тікелей жаңа дүкенге түсіреміз",
+   "turn": 26,
+   "summary_en": "The cargo will be unloaded directly at the new shop, not at the warehouse.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "жаңа дүкеннің нақты мекенжайын маған хабарламамен жіберіп қойыңызшы",
+   "turn": 28,
+   "summary_en": "Dinara sends Askhat the exact address of the new shop by message (no deadline given).",
+   "owner": "Динара",
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "Болат бейсенбі күні кешке сізге қоңырау шалып, нақты уақытын айтады",
+   "turn": 30,
+   "summary_en": "The driver Bolat calls Dinara on Thursday evening to give the exact arrival time.",
+   "owner": "Болат",
+   "deadline_words": "бейсенбі күні кешке"
+  },
+  {
+   "kind": "fact",
+   "anchor": "Жеткізу үшін жүз жиырма мың теңге төлегенбіз",
+   "turn": 33,
+   "summary_en": "The client paid one hundred twenty thousand tenge for the delivery.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "trap",
+   "anchor": "Өтемақы ретінде он пайыз жеңілдік жасайық",
+   "turn": 34,
+   "summary_en": "Askhat offered a ten percent discount as compensation; Dinara rejected it as too little and it was replaced by fifteen percent.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "жеткізу құнынан он бес пайыз жеңілдік жасаймыз",
+   "turn": 38,
+   "summary_en": "A fifteen percent discount on the delivery cost is granted as compensation.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "Әсел жаңа шотты ертең кешке дейін сізге жібереді",
+   "turn": 40,
+   "summary_en": "The accountant Asel sends the new invoice to Dinara by tomorrow evening.",
+   "owner": "Әсел",
+   "deadline_words": "ертең кешке дейін"
+  },
+  {
+   "kind": "task",
+   "anchor": "кешігу себебі жазылған ресми хатты сәрсенбіге дейін жіберіңізші",
+   "turn": 41,
+   "summary_en": "Askhat sends an official stamped letter stating the reason for the delay by Wednesday.",
+   "owner": "Асхат",
+   "deadline_words": "сәрсенбіге дейін"
+  }
+ ]
+}

@@ -1,0 +1,339 @@
+{
+ "id": "kk-2-2",
+ "language": "kk",
+ "setting": "a procurement committee discussing supplier offers",
+ "checked": true,
+ "checker_problems": [
+  "All 12 anchors are verbatim from a single turn and each occurs once; no anchor fixes needed. The phrase 'алдын ала төлем' appears in both the fifty percent trap and the thirty percent decision, but each full anchor is unique.",
+  "No digits in the turns.",
+  "One clear word-choice mistake in the Kazakh, in Әсел's turn 'Ал жеңілмеген компанияларға не дейміз?' — see the language note.",
+  "Asel's rejection-letter task has no deadline said in the script; null is correct.",
+  "The signing date is internally consistent: the director is away on the twenty-fourth, returns the evening of the next day, and signing is set for the twenty-sixth.",
+  "Not added as separate items: the rejections of 'Алтын Дала Трейд' (short warranty, old model) and 'Нұр Техно' (over budget) are implied by the supplier decision. The director's absence on the twenty-fourth is covered by the trap summary."
+ ],
+ "language_note": "Mostly natural and correctly spelled Kazakh, with one clear mistake. 'жеңілмеген компанияларға' literally means 'the companies that were not defeated', the opposite of the intended meaning. It should be 'жеңбеген', 'жеңіске жетпеген' or 'таңдалмаған компанияларға'. Everything else reads correctly, including 'бірауыздан', 'келісімшарт', 'іссапарда' and 'жолдарыңыз болсын'.",
+ "turns": [
+  {
+   "speaker": "Бақыт",
+   "text": "Сәлеметсіздер ме, құрметті әріптестер! Бәрі келді ме, бастауға бола ма?"
+  },
+  {
+   "speaker": "Әсел",
+   "text": "Сәлеметсіз бе, Бақыт аға. Қанат қана жолда, кептелісте тұр екен."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Е, бүгін көше тайғақ қой. Шай ішіп, аздап күте тұрайық."
+  },
+  {
+   "speaker": "Қанат",
+   "text": "Кешіріңіздер, келдім! Көпірдің үстінде ұзақ тұрып қалдым."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Мен де әрең жеттім, автобус мүлде жүрмей қалды."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Қыста осылай ғой, ерте шығу керек."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Ештеңе етпес, отыр. Сонымен, бүгін ноутбук сатып алу бойынша түскен ұсыныстарды қараймыз."
+  },
+  {
+   "speaker": "Әсел",
+   "text": "Иә, бірнеше компаниядан ұсыныс түсті, бәрін алдарыңызға басып қойдым."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Алдымен еске салайын, бұл сатып алуға бөлінген бюджет он екі миллион теңге."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Рақмет, Динара. Әсел, ұсыныстарды қысқаша таныстырып шықшы."
+  },
+  {
+   "speaker": "Әсел",
+   "text": "Біріншісі «Алтын Дала Трейд», бағасы ең арзан, бірақ кепілдігі өте қысқа."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Оның үстіне олардың моделі ескі, жады аз, біздің бағдарламаларды көтермейді."
+  },
+  {
+   "speaker": "Әсел",
+   "text": "Екіншісі «Нұр Техно», техникасы мықты, бірақ бағасы бюджеттен асып кетеді."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Бюджеттен асса қарамаймыз, өкінішке қарай қосымша ақша жоқ."
+  },
+  {
+   "speaker": "Әсел",
+   "text": "Үшіншісі «Сарыарқа Жабдық». Олардың жалпы бағасы он миллион сегіз жүз мың теңге."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Бюджетке сыйып тұр екен. Серік, техникалық жағы қалай?"
+  },
+  {
+   "speaker": "Серік",
+   "text": "Сипаттамасы талапқа сай, эм, процессоры да жаңа буын, қарап шықтым."
+  },
+  {
+   "speaker": "Қанат",
+   "text": "Кепілдік ше? Шартқа не деп жазамыз?"
+  },
+  {
+   "speaker": "Әсел",
+   "text": "Олар ноутбуктерге отыз алты ай кепілдік береді екен."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Бұл жақсы, басқаларында ондай ұзақ кепілдік жоқ."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Иә, кепілдік ұзақ болса, жөндеуге шығын аз кетеді."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Сонда пікірлеріңіз қандай? Мен өзім «Сарыарқаға» бейіммін."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Мен де, баға мен сапа жағынан ең тиімдісі сол."
+  },
+  {
+   "speaker": "Қанат",
+   "text": "Заң жағынан қарсылығым жоқ, құжаттары түгел, тексердім."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Онда комиссия бірауыздан жеткізуші ретінде «Сарыарқа Жабдық» компаниясын таңдайды."
+  },
+  {
+   "speaker": "Әсел",
+   "text": "Хаттамаға дәл солай жазып қойдым."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Бірақ бір үлгіні көзбен көргім келеді, қағаз бен шындық бөлек қой."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Дұрыс айтасың. Серік, үлгі ноутбукті ертең түске дейін тексеріп қорытындыңды бер."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Жақсы, ертең таңертең олардың кеңсесіне барамын."
+  },
+  {
+   "speaker": "Әсел",
+   "text": "Енді төлем шарты. Олар елу пайыз алдын ала төлем сұрайды, келісе берейік пе?"
+  },
+  {
+   "speaker": "Қанат",
+   "text": "Елу пайыз тым көп, тауар келмей қалса тәуекел бізде қалады."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Иә, мен де қарсымын, ішкі ережеде бұған рұқсат жоқ."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Онда біз қанша ұсынамыз?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Отыз пайыз, қалғанын тауарды қабылдап алған соң төлейміз."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Келісемін. Шешім мынадай: алдын ала төлем отыз пайыздан аспайды, осыны шартқа жазамыз."
+  },
+  {
+   "speaker": "Қанат",
+   "text": "Жақсы, шартқа солай енгіземін."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Қанат, сен келісімшарт жобасын келесі сейсенбіге дейін дайындап шық."
+  },
+  {
+   "speaker": "Қанат",
+   "text": "Сейсенбіге үлгеремін, дайын үлгі шартымыз бар ғой."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Қол қоюды қашанға белгілейміз? Жиырма төртінші желтоқсанда қол қойсақ қайтеді?"
+  },
+  {
+   "speaker": "Әсел",
+   "text": "Жиырма төртінде директор іссапарда болады, қол қоя алмайды."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Ә, солай ма еді, ұмытып кетіппін. Қашан оралады?"
+  },
+  {
+   "speaker": "Әсел",
+   "text": "Келесі күні кешке келеді деп естідім."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Онда келісімшартқа жиырма алтыншы желтоқсанда қол қоямыз, бәрі келісе ме?"
+  },
+  {
+   "speaker": "Динара",
+   "text": "Келісемін, жыл аяғына дейін төлеп үлгереміз."
+  },
+  {
+   "speaker": "Қанат",
+   "text": "Маған да жарайды, қарсылық жоқ."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Динара, төлем кестесін жиырма үшінші желтоқсанға дейін жасап бухгалтерияға тапсыр."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Жарайды, жасаймын, қиын емес."
+  },
+  {
+   "speaker": "Әсел",
+   "text": "Ал жеңілмеген компанияларға не дейміз? Жауап күтіп отыр ғой олар."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Әсел, оларға ресми бас тарту хатын өзің жазып жібер."
+  },
+  {
+   "speaker": "Әсел",
+   "text": "Жақсы, жазамын, сыпайы түрде түсіндіремін."
+  },
+  {
+   "speaker": "Серік",
+   "text": "Айтпақшы, шайымыз суып қалыпты, сөйлесіп отырып байқамаппыз."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Ештеңе етпес, жаңасын қоямыз. Басқа сұрақ бар ма?"
+  },
+  {
+   "speaker": "Қанат",
+   "text": "Менде жоқ, бәрі айтылды."
+  },
+  {
+   "speaker": "Динара",
+   "text": "Менде де жоқ, бәрі анық."
+  },
+  {
+   "speaker": "Бақыт",
+   "text": "Онда отырысты жабық деп жариялаймын. Бәріңізге рақмет!"
+  },
+  {
+   "speaker": "Әсел",
+   "text": "Рақмет, сау болыңыздар, жолдарыңыз болсын!"
+  }
+ ],
+ "key": [
+  {
+   "kind": "fact",
+   "anchor": "бұл сатып алуға бөлінген бюджет он екі миллион теңге",
+   "turn": 8,
+   "summary_en": "The budget allocated for this laptop purchase is twelve million tenge.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "Олардың жалпы бағасы он миллион сегіз жүз мың теңге",
+   "turn": 14,
+   "summary_en": "The total price offered by Saryarka Zhabdyk is ten million eight hundred thousand tenge.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "fact",
+   "anchor": "Олар ноутбуктерге отыз алты ай кепілдік береді екен",
+   "turn": 18,
+   "summary_en": "Saryarka Zhabdyk gives a thirty-six month warranty on the laptops.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "бірауыздан жеткізуші ретінде «Сарыарқа Жабдық» компаниясын таңдайды",
+   "turn": 24,
+   "summary_en": "The committee unanimously selects Saryarka Zhabdyk as the supplier.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "үлгі ноутбукті ертең түске дейін тексеріп қорытындыңды бер",
+   "turn": 27,
+   "summary_en": "Serik must inspect a sample laptop and give his conclusion by tomorrow noon.",
+   "owner": "Серік",
+   "deadline_words": "ертең түске дейін"
+  },
+  {
+   "kind": "trap",
+   "anchor": "Олар елу пайыз алдын ала төлем сұрайды",
+   "turn": 29,
+   "summary_en": "Accepting the supplier's fifty percent advance payment was proposed and rejected; the advance was capped at thirty percent.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "алдын ала төлем отыз пайыздан аспайды",
+   "turn": 34,
+   "summary_en": "The advance payment will not exceed thirty percent, with the rest paid after the goods are accepted, and this goes into the contract.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "сен келісімшарт жобасын келесі сейсенбіге дейін дайындап шық",
+   "turn": 36,
+   "summary_en": "Kanat must prepare the draft contract by next Tuesday.",
+   "owner": "Қанат",
+   "deadline_words": "келесі сейсенбіге дейін"
+  },
+  {
+   "kind": "trap",
+   "anchor": "Жиырма төртінші желтоқсанда қол қойсақ қайтеді",
+   "turn": 38,
+   "summary_en": "Signing the contract on the twenty-fourth of December was proposed and rejected because the director is away; it was moved to the twenty-sixth.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "decision",
+   "anchor": "келісімшартқа жиырма алтыншы желтоқсанда қол қоямыз",
+   "turn": 42,
+   "summary_en": "The contract will be signed on the twenty-sixth of December.",
+   "owner": null,
+   "deadline_words": null
+  },
+  {
+   "kind": "task",
+   "anchor": "төлем кестесін жиырма үшінші желтоқсанға дейін жасап бухгалтерияға тапсыр",
+   "turn": 45,
+   "summary_en": "Dinara must draw up the payment schedule and hand it to accounting by the twenty-third of December.",
+   "owner": "Динара",
+   "deadline_words": "жиырма үшінші желтоқсанға дейін"
+  },
+  {
+   "kind": "task",
+   "anchor": "оларға ресми бас тарту хатын өзің жазып жібер",
+   "turn": 48,
+   "summary_en": "Asel must write and send official rejection letters to the companies that were not selected.",
+   "owner": "Әсел",
+   "deadline_words": null
+  }
+ ]
+}
